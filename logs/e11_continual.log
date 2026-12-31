@@ -1,0 +1,25 @@
+0 {'HPVC': 0.0014243125915527344, 'HPVC, no start symbol': 0.000812530517578125, '8-gram': 0.019214153289794922}
+0 LSTM 21 [np.float64(0.16), np.float64(0.13), np.float64(0.12), np.float64(0.21), np.float64(1.0)]
+0 LSTM + full replay 21 [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+0 Transformer 32 [np.float64(0.16), np.float64(0.15), np.float64(0.12), np.float64(0.23), np.float64(1.0)]
+0 Mamba 93 [np.float64(0.19), np.float64(0.12), np.float64(0.15), np.float64(0.08), np.float64(1.0)]
+1 {'HPVC': 0.0017244815826416016, 'HPVC, no start symbol': 0.0012073516845703125, '8-gram': 0.02590346336364746}
+1 LSTM 21 [np.float64(0.13), np.float64(0.13), np.float64(0.2), np.float64(0.17), np.float64(1.0)]
+1 LSTM + full replay 22 [np.float64(1.0), np.float64(0.96), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+1 Transformer 39 [np.float64(0.13), np.float64(0.15), np.float64(0.14), np.float64(0.2), np.float64(1.0)]
+1 Mamba 97 [np.float64(0.19), np.float64(0.15), np.float64(0.15), np.float64(0.15), np.float64(1.0)]
+2 {'HPVC': 0.0011439323425292969, 'HPVC, no start symbol': 0.0007638931274414062, '8-gram': 0.014566898345947266}
+2 LSTM 20 [np.float64(0.15), np.float64(0.16), np.float64(0.17), np.float64(0.2), np.float64(1.0)]
+2 LSTM + full replay 23 [np.float64(0.99), np.float64(1.0), np.float64(0.96), np.float64(1.0), np.float64(0.92)]
+2 Transformer 35 [np.float64(0.14), np.float64(0.15), np.float64(0.13), np.float64(0.16), np.float64(1.0)]
+2 Mamba 106 [np.float64(0.12), np.float64(0.15), np.float64(0.11), np.float64(0.12), np.float64(1.0)]
+saved e11
+task                       0      1      2      3      4
+method                                                  
+8-gram                 0.435  0.491  0.451  0.458  0.428
+HPVC                   1.000  1.000  1.000  1.000  1.000
+HPVC, no start symbol  0.787  0.766  0.778  0.795  0.848
+LSTM                   0.148  0.141  0.160  0.193  1.000
+LSTM + full replay     0.995  0.985  0.985  1.000  0.972
+Mamba                  0.167  0.142  0.133  0.118  1.000
+Transformer            0.146  0.150  0.132  0.196  1.000

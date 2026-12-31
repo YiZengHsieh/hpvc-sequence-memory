@@ -1,0 +1,389 @@
+{
+ "rows": [
+  {
+   "seed": 0,
+   "n": 10,
+   "method": "HPVC",
+   "acc": 0.4034754276405105,
+   "hyper": 6
+  },
+  {
+   "seed": 0,
+   "n": 10,
+   "method": "n-gram",
+   "acc": 0.4034754276405105,
+   "hyper": 6
+  },
+  {
+   "seed": 0,
+   "n": 10,
+   "method": "LSTM",
+   "acc": 0.37958186864852905
+  },
+  {
+   "seed": 0,
+   "n": 10,
+   "method": "Transformer",
+   "acc": 0.3744230270385742
+  },
+  {
+   "seed": 0,
+   "n": 10,
+   "method": "Mamba",
+   "acc": 0.42791202664375305
+  },
+  {
+   "seed": 0,
+   "n": 30,
+   "method": "HPVC",
+   "acc": 0.4602226445832202,
+   "hyper": 4
+  },
+  {
+   "seed": 0,
+   "n": 30,
+   "method": "n-gram",
+   "acc": 0.45452077111050776,
+   "hyper": 5
+  },
+  {
+   "seed": 0,
+   "n": 30,
+   "method": "LSTM",
+   "acc": 0.49361932277679443
+  },
+  {
+   "seed": 0,
+   "n": 30,
+   "method": "Transformer",
+   "acc": 0.39451533555984497
+  },
+  {
+   "seed": 0,
+   "n": 30,
+   "method": "Mamba",
+   "acc": 0.42926961183547974
+  },
+  {
+   "seed": 0,
+   "n": 100,
+   "method": "HPVC",
+   "acc": 0.505566114580505,
+   "hyper": 4
+  },
+  {
+   "seed": 0,
+   "n": 100,
+   "method": "n-gram",
+   "acc": 0.505566114580505,
+   "hyper": 4
+  },
+  {
+   "seed": 0,
+   "n": 100,
+   "method": "LSTM",
+   "acc": 0.5479229092597961
+  },
+  {
+   "seed": 0,
+   "n": 100,
+   "method": "Transformer",
+   "acc": 0.45099103450775146
+  },
+  {
+   "seed": 0,
+   "n": 100,
+   "method": "Mamba",
+   "acc": 0.5232147574424744
+  },
+  {
+   "seed": 0,
+   "n": 222,
+   "method": "HPVC",
+   "acc": 0.5332609285908227,
+   "hyper": 4
+  },
+  {
+   "seed": 0,
+   "n": 222,
+   "method": "n-gram",
+   "acc": 0.5332609285908227,
+   "hyper": 4
+  },
+  {
+   "seed": 0,
+   "n": 222,
+   "method": "LSTM",
+   "acc": 0.572902500629425
+  },
+  {
+   "seed": 0,
+   "n": 222,
+   "method": "Transformer",
+   "acc": 0.46701058745384216
+  },
+  {
+   "seed": 0,
+   "n": 222,
+   "method": "Mamba",
+   "acc": 0.5487374663352966
+  },
+  {
+   "seed": 1,
+   "n": 10,
+   "method": "HPVC",
+   "acc": 0.41922345913657344,
+   "hyper": 4
+  },
+  {
+   "seed": 1,
+   "n": 10,
+   "method": "n-gram",
+   "acc": 0.41677979907683954,
+   "hyper": 5
+  },
+  {
+   "seed": 1,
+   "n": 10,
+   "method": "LSTM",
+   "acc": 0.3934292793273926
+  },
+  {
+   "seed": 1,
+   "n": 10,
+   "method": "Transformer",
+   "acc": 0.3784957826137543
+  },
+  {
+   "seed": 1,
+   "n": 10,
+   "method": "Mamba",
+   "acc": 0.4216671288013458
+  },
+  {
+   "seed": 1,
+   "n": 30,
+   "method": "HPVC",
+   "acc": 0.4379581862612001,
+   "hyper": 4
+  },
+  {
+   "seed": 1,
+   "n": 30,
+   "method": "n-gram",
+   "acc": 0.4379581862612001,
+   "hyper": 4
+  },
+  {
+   "seed": 1,
+   "n": 30,
+   "method": "LSTM",
+   "acc": 0.46103718876838684
+  },
+  {
+   "seed": 1,
+   "n": 30,
+   "method": "Transformer",
+   "acc": 0.4023893475532532
+  },
+  {
+   "seed": 1,
+   "n": 30,
+   "method": "Mamba",
+   "acc": 0.4300841689109802
+  },
+  {
+   "seed": 1,
+   "n": 100,
+   "method": "HPVC",
+   "acc": 0.5017648655986967,
+   "hyper": 4
+  },
+  {
+   "seed": 1,
+   "n": 100,
+   "method": "n-gram",
+   "acc": 0.5017648655986967,
+   "hyper": 4
+  },
+  {
+   "seed": 1,
+   "n": 100,
+   "method": "LSTM",
+   "acc": 0.5259299278259277
+  },
+  {
+   "seed": 1,
+   "n": 100,
+   "method": "Transformer",
+   "acc": 0.4414879083633423
+  },
+  {
+   "seed": 1,
+   "n": 100,
+   "method": "Mamba",
+   "acc": 0.5319033265113831
+  },
+  {
+   "seed": 1,
+   "n": 222,
+   "method": "HPVC",
+   "acc": 0.5332609285908227,
+   "hyper": 4
+  },
+  {
+   "seed": 1,
+   "n": 222,
+   "method": "n-gram",
+   "acc": 0.5332609285908227,
+   "hyper": 4
+  },
+  {
+   "seed": 1,
+   "n": 222,
+   "method": "LSTM",
+   "acc": 0.5658430457115173
+  },
+  {
+   "seed": 1,
+   "n": 222,
+   "method": "Transformer",
+   "acc": 0.45995113253593445
+  },
+  {
+   "seed": 1,
+   "n": 222,
+   "method": "Mamba",
+   "acc": 0.5446646809577942
+  },
+  {
+   "seed": 2,
+   "n": 10,
+   "method": "HPVC",
+   "acc": 0.42275319033396686,
+   "hyper": 2
+  },
+  {
+   "seed": 2,
+   "n": 10,
+   "method": "n-gram",
+   "acc": 0.42275319033396686,
+   "hyper": 2
+  },
+  {
+   "seed": 2,
+   "n": 10,
+   "method": "LSTM",
+   "acc": 0.3918001651763916
+  },
+  {
+   "seed": 2,
+   "n": 10,
+   "method": "Transformer",
+   "acc": 0.3763236403465271
+  },
+  {
+   "seed": 2,
+   "n": 10,
+   "method": "Mamba",
+   "acc": 0.42764049768447876
+  },
+  {
+   "seed": 2,
+   "n": 30,
+   "method": "HPVC",
+   "acc": 0.4287265815910942,
+   "hyper": 4
+  },
+  {
+   "seed": 2,
+   "n": 30,
+   "method": "n-gram",
+   "acc": 0.4287265815910942,
+   "hyper": 4
+  },
+  {
+   "seed": 2,
+   "n": 30,
+   "method": "LSTM",
+   "acc": 0.44474613666534424
+  },
+  {
+   "seed": 2,
+   "n": 30,
+   "method": "Transformer",
+   "acc": 0.38799890875816345
+  },
+  {
+   "seed": 2,
+   "n": 30,
+   "method": "Mamba",
+   "acc": 0.4474613070487976
+  },
+  {
+   "seed": 2,
+   "n": 100,
+   "method": "HPVC",
+   "acc": 0.4775997827857725,
+   "hyper": 3
+  },
+  {
+   "seed": 2,
+   "n": 100,
+   "method": "n-gram",
+   "acc": 0.4775997827857725,
+   "hyper": 3
+  },
+  {
+   "seed": 2,
+   "n": 100,
+   "method": "LSTM",
+   "acc": 0.5414064526557922
+  },
+  {
+   "seed": 2,
+   "n": 100,
+   "method": "Transformer",
+   "acc": 0.44284549355506897
+  },
+  {
+   "seed": 2,
+   "n": 100,
+   "method": "Mamba",
+   "acc": 0.5131686329841614
+  },
+  {
+   "seed": 2,
+   "n": 222,
+   "method": "HPVC",
+   "acc": 0.5332609285908227,
+   "hyper": 4
+  },
+  {
+   "seed": 2,
+   "n": 222,
+   "method": "n-gram",
+   "acc": 0.5332609285908227,
+   "hyper": 4
+  },
+  {
+   "seed": 2,
+   "n": 222,
+   "method": "LSTM",
+   "acc": 0.5726310014724731
+  },
+  {
+   "seed": 2,
+   "n": 222,
+   "method": "Transformer",
+   "acc": 0.473798543214798
+  },
+  {
+   "seed": 2,
+   "n": 222,
+   "method": "Mamba",
+   "acc": 0.5557969212532043
+  }
+ ],
+ "unigram": 0.1474341569372794
+}

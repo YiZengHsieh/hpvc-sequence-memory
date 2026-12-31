@@ -1,0 +1,842 @@
+[
+ {
+  "kind": "readout",
+  "seed": 0,
+  "x": 0,
+  "method": "Full: elastic, 2LCS/(|q|+L)",
+  "acc": 0.9865591397849462
+ },
+ {
+  "kind": "readout",
+  "seed": 0,
+  "x": 0,
+  "method": "Normalised by |q| only",
+  "acc": 0.8198924731182796
+ },
+ {
+  "kind": "readout",
+  "seed": 0,
+  "x": 0,
+  "method": "Normalised by L only",
+  "acc": 0.7473118279569892
+ },
+ {
+  "kind": "readout",
+  "seed": 0,
+  "x": 0,
+  "method": "Uniform digits, no alignment",
+  "acc": 0.46236559139784944
+ },
+ {
+  "kind": "readout",
+  "seed": 0,
+  "x": 0,
+  "method": "Uniform digits, offset band 2",
+  "acc": 0.9301075268817204
+ },
+ {
+  "kind": "readout",
+  "seed": 0,
+  "x": 0,
+  "method": "Place-value digits (original)",
+  "acc": 0.4166666666666667
+ },
+ {
+  "kind": "readout",
+  "seed": 0,
+  "x": 0,
+  "method": "Adaptive choice of read-out",
+  "acc": 0.8575268817204301
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0,
+  "method": "HPVC elastic",
+  "acc": 0.9865591397849462
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0,
+  "method": "HPVC aligned",
+  "acc": 0.4731182795698925
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0,
+  "method": "PV column (original)",
+  "acc": 0.41397849462365593
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.001,
+  "method": "HPVC elastic",
+  "acc": 0.9811827956989247
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.001,
+  "method": "HPVC aligned",
+  "acc": 0.46774193548387094
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.001,
+  "method": "PV column (original)",
+  "acc": 0.40860215053763443
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.003,
+  "method": "HPVC elastic",
+  "acc": 0.9838709677419355
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.003,
+  "method": "HPVC aligned",
+  "acc": 0.4435483870967742
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.003,
+  "method": "PV column (original)",
+  "acc": 0.3790322580645161
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.01,
+  "method": "HPVC elastic",
+  "acc": 0.9623655913978495
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.01,
+  "method": "HPVC aligned",
+  "acc": 0.4650537634408602
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.01,
+  "method": "PV column (original)",
+  "acc": 0.3763440860215054
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.02,
+  "method": "HPVC elastic",
+  "acc": 0.9489247311827957
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.02,
+  "method": "HPVC aligned",
+  "acc": 0.4327956989247312
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.02,
+  "method": "PV column (original)",
+  "acc": 0.3010752688172043
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.05,
+  "method": "HPVC elastic",
+  "acc": 0.9032258064516129
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.05,
+  "method": "HPVC aligned",
+  "acc": 0.40053763440860213
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.05,
+  "method": "PV column (original)",
+  "acc": 0.25268817204301075
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.1,
+  "method": "HPVC elastic",
+  "acc": 0.8333333333333334
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.1,
+  "method": "HPVC aligned",
+  "acc": 0.3575268817204301
+ },
+ {
+  "kind": "digit",
+  "seed": 0,
+  "x": 0.1,
+  "method": "PV column (original)",
+  "acc": 0.18010752688172044
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 100,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 100,
+  "method": "0.45",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 100,
+  "method": "0.60",
+  "acc": 0.99
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 1000,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 1000,
+  "method": "0.45",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 1000,
+  "method": "0.60",
+  "acc": 0.97
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 10000,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 10000,
+  "method": "0.45",
+  "acc": 0.99
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 10000,
+  "method": "0.60",
+  "acc": 0.915
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 50000,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 50000,
+  "method": "0.45",
+  "acc": 0.99
+ },
+ {
+  "kind": "size",
+  "seed": 0,
+  "x": 50000,
+  "method": "0.60",
+  "acc": 0.895
+ },
+ {
+  "kind": "readout",
+  "seed": 1,
+  "x": 0,
+  "method": "Full: elastic, 2LCS/(|q|+L)",
+  "acc": 0.989247311827957
+ },
+ {
+  "kind": "readout",
+  "seed": 1,
+  "x": 0,
+  "method": "Normalised by |q| only",
+  "acc": 0.8010752688172043
+ },
+ {
+  "kind": "readout",
+  "seed": 1,
+  "x": 0,
+  "method": "Normalised by L only",
+  "acc": 0.7580645161290323
+ },
+ {
+  "kind": "readout",
+  "seed": 1,
+  "x": 0,
+  "method": "Uniform digits, no alignment",
+  "acc": 0.4489247311827957
+ },
+ {
+  "kind": "readout",
+  "seed": 1,
+  "x": 0,
+  "method": "Uniform digits, offset band 2",
+  "acc": 0.9327956989247311
+ },
+ {
+  "kind": "readout",
+  "seed": 1,
+  "x": 0,
+  "method": "Place-value digits (original)",
+  "acc": 0.4327956989247312
+ },
+ {
+  "kind": "readout",
+  "seed": 1,
+  "x": 0,
+  "method": "Adaptive choice of read-out",
+  "acc": 0.8440860215053764
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0,
+  "method": "HPVC elastic",
+  "acc": 0.989247311827957
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0,
+  "method": "HPVC aligned",
+  "acc": 0.43010752688172044
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0,
+  "method": "PV column (original)",
+  "acc": 0.4327956989247312
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.001,
+  "method": "HPVC elastic",
+  "acc": 0.9865591397849462
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.001,
+  "method": "HPVC aligned",
+  "acc": 0.41935483870967744
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.001,
+  "method": "PV column (original)",
+  "acc": 0.4381720430107527
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.003,
+  "method": "HPVC elastic",
+  "acc": 0.9838709677419355
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.003,
+  "method": "HPVC aligned",
+  "acc": 0.4274193548387097
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.003,
+  "method": "PV column (original)",
+  "acc": 0.3978494623655914
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.01,
+  "method": "HPVC elastic",
+  "acc": 0.9489247311827957
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.01,
+  "method": "HPVC aligned",
+  "acc": 0.4274193548387097
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.01,
+  "method": "PV column (original)",
+  "acc": 0.3575268817204301
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.02,
+  "method": "HPVC elastic",
+  "acc": 0.9381720430107527
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.02,
+  "method": "HPVC aligned",
+  "acc": 0.4166666666666667
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.02,
+  "method": "PV column (original)",
+  "acc": 0.33064516129032256
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.05,
+  "method": "HPVC elastic",
+  "acc": 0.9327956989247311
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.05,
+  "method": "HPVC aligned",
+  "acc": 0.3548387096774194
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.05,
+  "method": "PV column (original)",
+  "acc": 0.260752688172043
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.1,
+  "method": "HPVC elastic",
+  "acc": 0.8682795698924731
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.1,
+  "method": "HPVC aligned",
+  "acc": 0.34139784946236557
+ },
+ {
+  "kind": "digit",
+  "seed": 1,
+  "x": 0.1,
+  "method": "PV column (original)",
+  "acc": 0.19623655913978494
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 100,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 100,
+  "method": "0.45",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 100,
+  "method": "0.60",
+  "acc": 0.995
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 1000,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 1000,
+  "method": "0.45",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 1000,
+  "method": "0.60",
+  "acc": 0.97
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 10000,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 10000,
+  "method": "0.45",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 10000,
+  "method": "0.60",
+  "acc": 0.955
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 50000,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 50000,
+  "method": "0.45",
+  "acc": 0.985
+ },
+ {
+  "kind": "size",
+  "seed": 1,
+  "x": 50000,
+  "method": "0.60",
+  "acc": 0.88
+ },
+ {
+  "kind": "readout",
+  "seed": 2,
+  "x": 0,
+  "method": "Full: elastic, 2LCS/(|q|+L)",
+  "acc": 0.989247311827957
+ },
+ {
+  "kind": "readout",
+  "seed": 2,
+  "x": 0,
+  "method": "Normalised by |q| only",
+  "acc": 0.7983870967741935
+ },
+ {
+  "kind": "readout",
+  "seed": 2,
+  "x": 0,
+  "method": "Normalised by L only",
+  "acc": 0.7258064516129032
+ },
+ {
+  "kind": "readout",
+  "seed": 2,
+  "x": 0,
+  "method": "Uniform digits, no alignment",
+  "acc": 0.4220430107526882
+ },
+ {
+  "kind": "readout",
+  "seed": 2,
+  "x": 0,
+  "method": "Uniform digits, offset band 2",
+  "acc": 0.9086021505376344
+ },
+ {
+  "kind": "readout",
+  "seed": 2,
+  "x": 0,
+  "method": "Place-value digits (original)",
+  "acc": 0.3951612903225806
+ },
+ {
+  "kind": "readout",
+  "seed": 2,
+  "x": 0,
+  "method": "Adaptive choice of read-out",
+  "acc": 0.8306451612903226
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0,
+  "method": "HPVC elastic",
+  "acc": 0.9919354838709677
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0,
+  "method": "HPVC aligned",
+  "acc": 0.4166666666666667
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0,
+  "method": "PV column (original)",
+  "acc": 0.3951612903225806
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.001,
+  "method": "HPVC elastic",
+  "acc": 0.9865591397849462
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.001,
+  "method": "HPVC aligned",
+  "acc": 0.4220430107526882
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.001,
+  "method": "PV column (original)",
+  "acc": 0.3736559139784946
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.003,
+  "method": "HPVC elastic",
+  "acc": 0.9731182795698925
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.003,
+  "method": "HPVC aligned",
+  "acc": 0.4166666666666667
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.003,
+  "method": "PV column (original)",
+  "acc": 0.3709677419354839
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.01,
+  "method": "HPVC elastic",
+  "acc": 0.9596774193548387
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.01,
+  "method": "HPVC aligned",
+  "acc": 0.41935483870967744
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.01,
+  "method": "PV column (original)",
+  "acc": 0.30913978494623656
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.02,
+  "method": "HPVC elastic",
+  "acc": 0.9381720430107527
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.02,
+  "method": "HPVC aligned",
+  "acc": 0.3951612903225806
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.02,
+  "method": "PV column (original)",
+  "acc": 0.28225806451612906
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.05,
+  "method": "HPVC elastic",
+  "acc": 0.8870967741935484
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.05,
+  "method": "HPVC aligned",
+  "acc": 0.3602150537634409
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.05,
+  "method": "PV column (original)",
+  "acc": 0.24193548387096775
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.1,
+  "method": "HPVC elastic",
+  "acc": 0.8413978494623656
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.1,
+  "method": "HPVC aligned",
+  "acc": 0.31989247311827956
+ },
+ {
+  "kind": "digit",
+  "seed": 2,
+  "x": 0.1,
+  "method": "PV column (original)",
+  "acc": 0.1424731182795699
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 100,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 100,
+  "method": "0.45",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 100,
+  "method": "0.60",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 1000,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 1000,
+  "method": "0.45",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 1000,
+  "method": "0.60",
+  "acc": 0.995
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 10000,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 10000,
+  "method": "0.45",
+  "acc": 0.99
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 10000,
+  "method": "0.60",
+  "acc": 0.915
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 50000,
+  "method": "0.30",
+  "acc": 1.0
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 50000,
+  "method": "0.45",
+  "acc": 0.985
+ },
+ {
+  "kind": "size",
+  "seed": 2,
+  "x": 50000,
+  "method": "0.60",
+  "acc": 0.875
+ }
+]

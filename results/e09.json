@@ -1,0 +1,529 @@
+{
+ "val": [
+  {
+   "nd": 6,
+   "grid": 1,
+   "step": 0.03,
+   "acc": 0.5384615384615384
+  },
+  {
+   "nd": 6,
+   "grid": 1,
+   "step": 0.05,
+   "acc": 0.5307692307692308
+  },
+  {
+   "nd": 6,
+   "grid": 1,
+   "step": 0.1,
+   "acc": 0.5153846153846153
+  },
+  {
+   "nd": 6,
+   "grid": 2,
+   "step": 0.03,
+   "acc": 0.5615384615384615
+  },
+  {
+   "nd": 6,
+   "grid": 2,
+   "step": 0.05,
+   "acc": 0.5557692307692308
+  },
+  {
+   "nd": 6,
+   "grid": 2,
+   "step": 0.1,
+   "acc": 0.5173076923076924
+  },
+  {
+   "nd": 6,
+   "grid": 3,
+   "step": 0.03,
+   "acc": 0.5826923076923077
+  },
+  {
+   "nd": 6,
+   "grid": 3,
+   "step": 0.05,
+   "acc": 0.5769230769230769
+  },
+  {
+   "nd": 6,
+   "grid": 3,
+   "step": 0.1,
+   "acc": 0.5615384615384615
+  },
+  {
+   "nd": 6,
+   "grid": 4,
+   "step": 0.03,
+   "acc": 0.5576923076923077
+  },
+  {
+   "nd": 6,
+   "grid": 4,
+   "step": 0.05,
+   "acc": 0.551923076923077
+  },
+  {
+   "nd": 6,
+   "grid": 4,
+   "step": 0.1,
+   "acc": 0.5307692307692308
+  },
+  {
+   "nd": 6,
+   "grid": 5,
+   "step": 0.03,
+   "acc": 0.573076923076923
+  },
+  {
+   "nd": 6,
+   "grid": 5,
+   "step": 0.05,
+   "acc": 0.575
+  },
+  {
+   "nd": 6,
+   "grid": 5,
+   "step": 0.1,
+   "acc": 0.5423076923076923
+  },
+  {
+   "nd": 8,
+   "grid": 1,
+   "step": 0.03,
+   "acc": 0.5788461538461539
+  },
+  {
+   "nd": 8,
+   "grid": 1,
+   "step": 0.05,
+   "acc": 0.575
+  },
+  {
+   "nd": 8,
+   "grid": 1,
+   "step": 0.1,
+   "acc": 0.55
+  },
+  {
+   "nd": 8,
+   "grid": 2,
+   "step": 0.03,
+   "acc": 0.5711538461538461
+  },
+  {
+   "nd": 8,
+   "grid": 2,
+   "step": 0.05,
+   "acc": 0.5807692307692308
+  },
+  {
+   "nd": 8,
+   "grid": 2,
+   "step": 0.1,
+   "acc": 0.5769230769230769
+  },
+  {
+   "nd": 8,
+   "grid": 3,
+   "step": 0.03,
+   "acc": 0.5826923076923077
+  },
+  {
+   "nd": 8,
+   "grid": 3,
+   "step": 0.05,
+   "acc": 0.6
+  },
+  {
+   "nd": 8,
+   "grid": 3,
+   "step": 0.1,
+   "acc": 0.5711538461538461
+  },
+  {
+   "nd": 8,
+   "grid": 4,
+   "step": 0.03,
+   "acc": 0.5615384615384615
+  },
+  {
+   "nd": 8,
+   "grid": 4,
+   "step": 0.05,
+   "acc": 0.5653846153846154
+  },
+  {
+   "nd": 8,
+   "grid": 4,
+   "step": 0.1,
+   "acc": 0.5442307692307692
+  },
+  {
+   "nd": 8,
+   "grid": 5,
+   "step": 0.03,
+   "acc": 0.5653846153846154
+  },
+  {
+   "nd": 8,
+   "grid": 5,
+   "step": 0.05,
+   "acc": 0.5807692307692308
+  },
+  {
+   "nd": 8,
+   "grid": 5,
+   "step": 0.1,
+   "acc": 0.5269230769230769
+  },
+  {
+   "nd": 12,
+   "grid": 1,
+   "step": 0.03,
+   "acc": 0.5846153846153846
+  },
+  {
+   "nd": 12,
+   "grid": 1,
+   "step": 0.05,
+   "acc": 0.5538461538461539
+  },
+  {
+   "nd": 12,
+   "grid": 1,
+   "step": 0.1,
+   "acc": 0.5288461538461539
+  },
+  {
+   "nd": 12,
+   "grid": 2,
+   "step": 0.03,
+   "acc": 0.5788461538461539
+  },
+  {
+   "nd": 12,
+   "grid": 2,
+   "step": 0.05,
+   "acc": 0.5634615384615385
+  },
+  {
+   "nd": 12,
+   "grid": 2,
+   "step": 0.1,
+   "acc": 0.5634615384615385
+  },
+  {
+   "nd": 12,
+   "grid": 3,
+   "step": 0.03,
+   "acc": 0.6
+  },
+  {
+   "nd": 12,
+   "grid": 3,
+   "step": 0.05,
+   "acc": 0.5846153846153846
+  },
+  {
+   "nd": 12,
+   "grid": 3,
+   "step": 0.1,
+   "acc": 0.5711538461538461
+  },
+  {
+   "nd": 12,
+   "grid": 4,
+   "step": 0.03,
+   "acc": 0.5557692307692308
+  },
+  {
+   "nd": 12,
+   "grid": 4,
+   "step": 0.05,
+   "acc": 0.5480769230769231
+  },
+  {
+   "nd": 12,
+   "grid": 4,
+   "step": 0.1,
+   "acc": 0.55
+  },
+  {
+   "nd": 12,
+   "grid": 5,
+   "step": 0.03,
+   "acc": 0.5865384615384616
+  },
+  {
+   "nd": 12,
+   "grid": 5,
+   "step": 0.05,
+   "acc": 0.5634615384615385
+  },
+  {
+   "nd": 12,
+   "grid": 5,
+   "step": 0.1,
+   "acc": 0.5538461538461539
+  }
+ ],
+ "best": {
+  "nd": 8,
+  "grid": 3,
+  "step": 0.05,
+  "acc": 0.6
+ },
+ "runs": [
+  {
+   "PV column (original)": 8,
+   "HPVC aligned": 7,
+   "HPVC elastic": 10,
+   "HPVC adaptive": 10,
+   "Edit distance (list)": 12,
+   "DTW on trajectories": 13,
+   "Pixel cosine": 7,
+   "Modified Hausdorff": 11
+  },
+  {
+   "PV column (original)": 5,
+   "HPVC aligned": 11,
+   "HPVC elastic": 14,
+   "HPVC adaptive": 12,
+   "Edit distance (list)": 17,
+   "DTW on trajectories": 17,
+   "Pixel cosine": 1,
+   "Modified Hausdorff": 13
+  },
+  {
+   "PV column (original)": 3,
+   "HPVC aligned": 9,
+   "HPVC elastic": 8,
+   "HPVC adaptive": 9,
+   "Edit distance (list)": 8,
+   "DTW on trajectories": 9,
+   "Pixel cosine": 5,
+   "Modified Hausdorff": 12
+  },
+  {
+   "PV column (original)": 2,
+   "HPVC aligned": 8,
+   "HPVC elastic": 8,
+   "HPVC adaptive": 8,
+   "Edit distance (list)": 7,
+   "DTW on trajectories": 9,
+   "Pixel cosine": 7,
+   "Modified Hausdorff": 15
+  },
+  {
+   "PV column (original)": 2,
+   "HPVC aligned": 7,
+   "HPVC elastic": 13,
+   "HPVC adaptive": 12,
+   "Edit distance (list)": 12,
+   "DTW on trajectories": 9,
+   "Pixel cosine": 8,
+   "Modified Hausdorff": 14
+  },
+  {
+   "PV column (original)": 6,
+   "HPVC aligned": 10,
+   "HPVC elastic": 14,
+   "HPVC adaptive": 12,
+   "Edit distance (list)": 18,
+   "DTW on trajectories": 15,
+   "Pixel cosine": 6,
+   "Modified Hausdorff": 17
+  },
+  {
+   "PV column (original)": 4,
+   "HPVC aligned": 8,
+   "HPVC elastic": 16,
+   "HPVC adaptive": 15,
+   "Edit distance (list)": 16,
+   "DTW on trajectories": 15,
+   "Pixel cosine": 1,
+   "Modified Hausdorff": 8
+  },
+  {
+   "PV column (original)": 2,
+   "HPVC aligned": 8,
+   "HPVC elastic": 13,
+   "HPVC adaptive": 13,
+   "Edit distance (list)": 13,
+   "DTW on trajectories": 12,
+   "Pixel cosine": 2,
+   "Modified Hausdorff": 13
+  },
+  {
+   "PV column (original)": 2,
+   "HPVC aligned": 7,
+   "HPVC elastic": 10,
+   "HPVC adaptive": 10,
+   "Edit distance (list)": 11,
+   "DTW on trajectories": 9,
+   "Pixel cosine": 2,
+   "Modified Hausdorff": 12
+  },
+  {
+   "PV column (original)": 3,
+   "HPVC aligned": 5,
+   "HPVC elastic": 16,
+   "HPVC adaptive": 13,
+   "Edit distance (list)": 14,
+   "DTW on trajectories": 16,
+   "Pixel cosine": 2,
+   "Modified Hausdorff": 9
+  },
+  {
+   "PV column (original)": 2,
+   "HPVC aligned": 10,
+   "HPVC elastic": 18,
+   "HPVC adaptive": 13,
+   "Edit distance (list)": 17,
+   "DTW on trajectories": 17,
+   "Pixel cosine": 5,
+   "Modified Hausdorff": 17
+  },
+  {
+   "PV column (original)": 3,
+   "HPVC aligned": 7,
+   "HPVC elastic": 13,
+   "HPVC adaptive": 9,
+   "Edit distance (list)": 13,
+   "DTW on trajectories": 14,
+   "Pixel cosine": 6,
+   "Modified Hausdorff": 6
+  },
+  {
+   "PV column (original)": 5,
+   "HPVC aligned": 7,
+   "HPVC elastic": 12,
+   "HPVC adaptive": 9,
+   "Edit distance (list)": 12,
+   "DTW on trajectories": 12,
+   "Pixel cosine": 3,
+   "Modified Hausdorff": 7
+  },
+  {
+   "PV column (original)": 4,
+   "HPVC aligned": 11,
+   "HPVC elastic": 13,
+   "HPVC adaptive": 13,
+   "Edit distance (list)": 11,
+   "DTW on trajectories": 10,
+   "Pixel cosine": 4,
+   "Modified Hausdorff": 13
+  },
+  {
+   "PV column (original)": 6,
+   "HPVC aligned": 6,
+   "HPVC elastic": 15,
+   "HPVC adaptive": 12,
+   "Edit distance (list)": 12,
+   "DTW on trajectories": 12,
+   "Pixel cosine": 5,
+   "Modified Hausdorff": 17
+  },
+  {
+   "PV column (original)": 2,
+   "HPVC aligned": 6,
+   "HPVC elastic": 12,
+   "HPVC adaptive": 6,
+   "Edit distance (list)": 7,
+   "DTW on trajectories": 11,
+   "Pixel cosine": 7,
+   "Modified Hausdorff": 15
+  },
+  {
+   "PV column (original)": 2,
+   "HPVC aligned": 10,
+   "HPVC elastic": 11,
+   "HPVC adaptive": 11,
+   "Edit distance (list)": 12,
+   "DTW on trajectories": 16,
+   "Pixel cosine": 1,
+   "Modified Hausdorff": 14
+  },
+  {
+   "PV column (original)": 3,
+   "HPVC aligned": 9,
+   "HPVC elastic": 13,
+   "HPVC adaptive": 11,
+   "Edit distance (list)": 14,
+   "DTW on trajectories": 15,
+   "Pixel cosine": 8,
+   "Modified Hausdorff": 12
+  },
+  {
+   "PV column (original)": 3,
+   "HPVC aligned": 9,
+   "HPVC elastic": 9,
+   "HPVC adaptive": 8,
+   "Edit distance (list)": 14,
+   "DTW on trajectories": 13,
+   "Pixel cosine": 2,
+   "Modified Hausdorff": 6
+  },
+  {
+   "PV column (original)": 2,
+   "HPVC aligned": 8,
+   "HPVC elastic": 14,
+   "HPVC adaptive": 11,
+   "Edit distance (list)": 13,
+   "DTW on trajectories": 11,
+   "Pixel cosine": 5,
+   "Modified Hausdorff": 14
+  }
+ ],
+ "hits": {
+  "PV column (original)": 69,
+  "HPVC aligned": 163,
+  "HPVC elastic": 252,
+  "HPVC adaptive": 217,
+  "Edit distance (list)": 253,
+  "DTW on trajectories": 255,
+  "Pixel cosine": 87,
+  "Modified Hausdorff": 245
+ },
+ "n": 400,
+ "ci": {
+  "PV column (original)": [
+   0.13863520704198948,
+   0.21259534584433135
+  ],
+  "HPVC aligned": [
+   0.360448078880106,
+   0.45631169559923657
+  ],
+  "HPVC elastic": [
+   0.581658783904476,
+   0.6758680195299616
+  ],
+  "HPVC adaptive": [
+   0.4935050341874029,
+   0.5906864207815478
+  ],
+  "Edit distance (list)": [
+   0.5842006801342122,
+   0.6782785618278105
+  ],
+  "DTW on trajectories": [
+   0.5892885147438963,
+   0.6830956042732971
+  ],
+  "Pixel cosine": [
+   0.17986162043542295,
+   0.26051282594743397
+  ],
+  "Modified Hausdorff": [
+   0.5639027290586998,
+   0.6589570046826405
+  ]
+ },
+ "meanlen": 68.5875,
+ "nval": 520
+}

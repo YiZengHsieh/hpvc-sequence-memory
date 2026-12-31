@@ -1,0 +1,18 @@
+0 0 35 23431 [np.float64(0.369)]
+0 1 115 44229 [np.float64(0.23), np.float64(0.364)]
+0 2 283 61216 [np.float64(0.184), np.float64(0.198), np.float64(0.412)]
+0 3 497 76742 [np.float64(0.152), np.float64(0.153), np.float64(0.159), np.float64(0.306)]
+0 4 728 90811 [np.float64(0.209), np.float64(0.141), np.float64(0.152), np.float64(0.209), np.float64(0.308)]
+saved e11_htm
+1 0 35 24651 [np.float64(0.412)]
+1 1 135 42102 [np.float64(0.216), np.float64(0.383)]
+1 2 291 60601 [np.float64(0.191), np.float64(0.172), np.float64(0.252)]
+1 3 491 77659 [np.float64(0.225), np.float64(0.183), np.float64(0.13), np.float64(0.403)]
+1 4 774 89904 [np.float64(0.175), np.float64(0.159), np.float64(0.108), np.float64(0.227), np.float64(0.188)]
+saved e11_htm
+2 0 38 23910 [np.float64(0.273)]
+2 1 112 44968 [np.float64(0.239), np.float64(0.414)]
+2 2 275 57569 [np.float64(0.18), np.float64(0.136), np.float64(0.291)]
+2 3 434 74147 [np.float64(0.186), np.float64(0.12), np.float64(0.238), np.float64(0.247)]
+2 4 678 87933 [np.float64(0.192), np.float64(0.134), np.float64(0.233), np.float64(0.195), np.float64(0.35)]
+saved e11_htm

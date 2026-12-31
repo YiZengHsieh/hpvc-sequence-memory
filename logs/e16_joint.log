@@ -1,0 +1,59 @@
+0 HPVC 0 1.0 0.533 {'ctx': 4, 'cues': 69}
+0 LSTM, blocks 25 0.178 0.533 {'val': np.float64(0.5393157262905162)}
+0 LSTM, blocks 50 0.212 0.504 {'val': np.float64(0.5063025210084033)}
+0 LSTM, blocks 100 0.301 0.467 {'val': np.float64(0.4762905162064826)}
+0 LSTM, blocks 200 0.285 0.439 {'val': np.float64(0.460984393757503)}
+0 LSTM, blocks 400 0.301 0.46 {'val': np.float64(0.45468187274909966)}
+0 LSTM, all data 50 0.176 0.518 {'val': np.float64(0.5363145258103241)}
+0 LSTM, all data 100 0.201 0.559 {'val': np.float64(0.5645258103241296)}
+0 LSTM, all data 200 0.217 0.571 {'val': np.float64(0.5726290516206483)}
+0 LSTM, all data 400 0.249 0.561 {'val': np.float64(0.5489195678271308)}
+0 LSTM, all data 800 0.936 0.537 {'val': np.float64(0.5237094837935174)}
+0 LSTM, all data 1600 0.982 0.533 {'val': np.float64(0.5168067226890757)}
+0 LSTM, all data 3200 1.0 0.543 {'val': np.float64(0.5285114045618248)}
+0 HPVC + LSTM 25 1.0 0.573 {'mix': 0.4}
+1 HPVC 0 1.0 0.533 {'ctx': 4, 'cues': 69}
+1 LSTM, blocks 25 0.195 0.542 {'val': np.float64(0.5579231692677071)}
+1 LSTM, blocks 50 0.193 0.515 {'val': np.float64(0.5120048019207684)}
+1 LSTM, blocks 100 0.336 0.459 {'val': np.float64(0.45468187274909966)}
+1 LSTM, blocks 200 0.336 0.455 {'val': np.float64(0.44087635054021607)}
+1 LSTM, blocks 400 0.336 0.455 {'val': np.float64(0.44987995198079234)}
+1 LSTM, all data 50 0.182 0.502 {'val': np.float64(0.5162064825930373)}
+1 LSTM, all data 100 0.194 0.562 {'val': np.float64(0.5681272509003601)}
+1 LSTM, all data 200 0.209 0.565 {'val': np.float64(0.5681272509003601)}
+1 LSTM, all data 400 0.3 0.569 {'val': np.float64(0.5453181272509003)}
+1 LSTM, all data 800 0.97 0.546 {'val': np.float64(0.523109243697479)}
+1 LSTM, all data 1600 0.997 0.542 {'val': np.float64(0.521608643457383)}
+1 LSTM, all data 3200 1.0 0.558 {'val': np.float64(0.5306122448979592)}
+1 HPVC + LSTM 25 1.0 0.585 {'mix': 0.4}
+2 HPVC 0 1.0 0.533 {'ctx': 4, 'cues': 69}
+2 LSTM, blocks 25 0.183 0.531 {'val': np.float64(0.5267106842737095)}
+2 LSTM, blocks 50 0.188 0.513 {'val': np.float64(0.4996998799519808)}
+2 LSTM, blocks 100 0.306 0.456 {'val': np.float64(0.43487394957983194)}
+2 LSTM, blocks 200 0.31 0.447 {'val': np.float64(0.42767106842737096)}
+2 LSTM, blocks 400 0.307 0.439 {'val': np.float64(0.4249699879951981)}
+2 LSTM, all data 50 0.188 0.495 {'val': np.float64(0.5027010804321729)}
+2 LSTM, all data 100 0.186 0.558 {'val': np.float64(0.5654261704681873)}
+2 LSTM, all data 200 0.201 0.566 {'val': np.float64(0.5654261704681873)}
+2 LSTM, all data 400 0.249 0.559 {'val': np.float64(0.5474189675870348)}
+2 LSTM, all data 800 0.951 0.541 {'val': np.float64(0.53031212484994)}
+2 LSTM, all data 1600 0.976 0.545 {'val': np.float64(0.5225090036014406)}
+2 LSTM, all data 3200 0.71 0.545 {'val': np.float64(0.5345138055222088)}
+2 HPVC + LSTM 25 1.0 0.58 {'mix': 0.4}
+saved e16
+                      recall  unseen
+method         steps                
+HPVC           0       1.000   0.533
+HPVC + LSTM    25      1.000   0.579
+LSTM, all data 50      0.182   0.505
+               100     0.194   0.560
+               200     0.209   0.567
+               400     0.266   0.563
+               800     0.953   0.541
+               1600    0.985   0.540
+               3200    0.903   0.549
+LSTM, blocks   25      0.185   0.535
+               50      0.197   0.511
+               100     0.314   0.461
+               200     0.310   0.447
+               400     0.315   0.451

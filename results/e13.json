@@ -1,0 +1,332 @@
+[
+ {
+  "kind": "len",
+  "L": 32,
+  "method": "HPVC elastic",
+  "us": 0.11500000255182385
+ },
+ {
+  "kind": "len",
+  "L": 32,
+  "method": "HPVC aligned",
+  "us": 0.031944991860655136
+ },
+ {
+  "kind": "len",
+  "L": 32,
+  "method": "LCS, dynamic programming",
+  "us": 1.3525500071409624
+ },
+ {
+  "kind": "len",
+  "L": 32,
+  "method": "Edit distance (list)",
+  "us": 1.3151150051271543
+ },
+ {
+  "kind": "len",
+  "L": 32,
+  "method": "DTW",
+  "us": 1.3588899946626043
+ },
+ {
+  "kind": "len",
+  "L": 64,
+  "method": "HPVC elastic",
+  "us": 0.19828999938908964
+ },
+ {
+  "kind": "len",
+  "L": 64,
+  "method": "HPVC aligned",
+  "us": 0.043939999159192666
+ },
+ {
+  "kind": "len",
+  "L": 64,
+  "method": "LCS, dynamic programming",
+  "us": 4.961194999850704
+ },
+ {
+  "kind": "len",
+  "L": 64,
+  "method": "Edit distance (list)",
+  "us": 5.189524999877904
+ },
+ {
+  "kind": "len",
+  "L": 64,
+  "method": "DTW",
+  "us": 6.584310003745486
+ },
+ {
+  "kind": "len",
+  "L": 128,
+  "method": "HPVC elastic",
+  "us": 0.48199500270129647
+ },
+ {
+  "kind": "len",
+  "L": 128,
+  "method": "HPVC aligned",
+  "us": 0.08080999577941839
+ },
+ {
+  "kind": "len",
+  "L": 128,
+  "method": "LCS, dynamic programming",
+  "us": 18.74695500191592
+ },
+ {
+  "kind": "len",
+  "L": 128,
+  "method": "Edit distance (list)",
+  "us": 20.55663499959337
+ },
+ {
+  "kind": "len",
+  "L": 128,
+  "method": "DTW",
+  "us": 32.58120500504447
+ },
+ {
+  "kind": "len",
+  "L": 256,
+  "method": "HPVC elastic",
+  "us": 1.6541549939574907
+ },
+ {
+  "kind": "len",
+  "L": 256,
+  "method": "HPVC aligned",
+  "us": 0.1558050007588463
+ },
+ {
+  "kind": "len",
+  "L": 256,
+  "method": "LCS, dynamic programming",
+  "us": 70.48692500575271
+ },
+ {
+  "kind": "len",
+  "L": 256,
+  "method": "Edit distance (list)",
+  "us": 79.65711999531777
+ },
+ {
+  "kind": "len",
+  "L": 256,
+  "method": "DTW",
+  "us": 156.93612000177382
+ },
+ {
+  "kind": "len",
+  "L": 512,
+  "method": "HPVC elastic",
+  "us": 6.845095003882307
+ },
+ {
+  "kind": "len",
+  "L": 512,
+  "method": "HPVC aligned",
+  "us": 0.3356100023665931
+ },
+ {
+  "kind": "len",
+  "L": 512,
+  "method": "LCS, dynamic programming",
+  "us": 311.706315005722
+ },
+ {
+  "kind": "len",
+  "L": 512,
+  "method": "Edit distance (list)",
+  "us": 384.21031000325456
+ },
+ {
+  "kind": "len",
+  "L": 512,
+  "method": "DTW",
+  "us": 804.1467450038908
+ },
+ {
+  "kind": "len",
+  "L": 1024,
+  "method": "HPVC elastic",
+  "us": 28.1721849933092
+ },
+ {
+  "kind": "len",
+  "L": 1024,
+  "method": "HPVC aligned",
+  "us": 0.7159150027291616
+ },
+ {
+  "kind": "len",
+  "L": 1024,
+  "method": "LCS, dynamic programming",
+  "us": 1100.4111250076676
+ },
+ {
+  "kind": "len",
+  "L": 1024,
+  "method": "Edit distance (list)",
+  "us": 1382.118605006326
+ },
+ {
+  "kind": "len",
+  "L": 1024,
+  "method": "DTW",
+  "us": 3392.3746649998066
+ },
+ {
+  "kind": "len",
+  "L": 2048,
+  "method": "HPVC elastic",
+  "us": 112.89148999821919
+ },
+ {
+  "kind": "len",
+  "L": 2048,
+  "method": "HPVC aligned",
+  "us": 1.3752199993177783
+ },
+ {
+  "kind": "len",
+  "L": 2048,
+  "method": "LCS, dynamic programming",
+  "us": 4781.803294999918
+ },
+ {
+  "kind": "len",
+  "L": 2048,
+  "method": "Edit distance (list)",
+  "us": 5484.282814995822
+ },
+ {
+  "kind": "len",
+  "L": 2048,
+  "method": "DTW",
+  "us": 19488.70475000149
+ },
+ {
+  "kind": "N",
+  "N": 100,
+  "method": "HPVC elastic",
+  "ms": 0.023121001504478045
+ },
+ {
+  "kind": "N",
+  "N": 100,
+  "method": "HPVC aligned",
+  "ms": 0.005465999493026175
+ },
+ {
+  "kind": "N",
+  "N": 100,
+  "method": "LCS, dynamic programming",
+  "ms": 0.5469370007631369
+ },
+ {
+  "kind": "N",
+  "N": 100,
+  "method": "Edit distance (list)",
+  "ms": 0.5894890000490705
+ },
+ {
+  "kind": "N",
+  "N": 100,
+  "method": "DTW",
+  "ms": 0.7290940011444036
+ },
+ {
+  "kind": "N",
+  "N": 1000,
+  "method": "HPVC elastic",
+  "ms": 0.21479700080817565
+ },
+ {
+  "kind": "N",
+  "N": 1000,
+  "method": "HPVC aligned",
+  "ms": 0.042802001189556904
+ },
+ {
+  "kind": "N",
+  "N": 1000,
+  "method": "LCS, dynamic programming",
+  "ms": 5.503444001078606
+ },
+ {
+  "kind": "N",
+  "N": 1000,
+  "method": "Edit distance (list)",
+  "ms": 5.736373999752686
+ },
+ {
+  "kind": "N",
+  "N": 1000,
+  "method": "DTW",
+  "ms": 7.231551000586478
+ },
+ {
+  "kind": "N",
+  "N": 10000,
+  "method": "HPVC elastic",
+  "ms": 2.2400630004995037
+ },
+ {
+  "kind": "N",
+  "N": 10000,
+  "method": "HPVC aligned",
+  "ms": 0.43895599992538337
+ },
+ {
+  "kind": "N",
+  "N": 10000,
+  "method": "LCS, dynamic programming",
+  "ms": 55.459630999393994
+ },
+ {
+  "kind": "N",
+  "N": 10000,
+  "method": "Edit distance (list)",
+  "ms": 59.812236000652774
+ },
+ {
+  "kind": "N",
+  "N": 10000,
+  "method": "DTW",
+  "ms": 72.55307500054187
+ },
+ {
+  "kind": "N",
+  "N": 50000,
+  "method": "HPVC elastic",
+  "ms": 9.197213999868836
+ },
+ {
+  "kind": "N",
+  "N": 50000,
+  "method": "HPVC aligned",
+  "ms": 2.2022379998816177
+ },
+ {
+  "kind": "N",
+  "N": 50000,
+  "method": "LCS, dynamic programming",
+  "ms": 242.27985499965143
+ },
+ {
+  "kind": "N",
+  "N": 50000,
+  "method": "Edit distance (list)",
+  "ms": 249.54164900009346
+ },
+ {
+  "kind": "N",
+  "N": 50000,
+  "method": "DTW",
+  "ms": 319.8630000006233
+ }
+]

@@ -1,0 +1,1644 @@
+{
+ "rows": [
+  {
+   "seed": 0,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 1,
+   "task": 0,
+   "sym": 0.1875,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 0,
+   "sym": 0.18125,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 1,
+   "sym": 0.190625,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 0,
+   "sym": 0.1875,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 1,
+   "sym": 0.1859375,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 2,
+   "sym": 0.1484375,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 0,
+   "sym": 0.209375,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 1,
+   "sym": 0.1734375,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 2,
+   "sym": 0.178125,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 3,
+   "sym": 0.153125,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 1,
+   "task": 0,
+   "sym": 0.39375,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 0,
+   "sym": 0.378125,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 1,
+   "sym": 0.3921875,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 0,
+   "sym": 0.365625,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 1,
+   "sym": 0.378125,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 2,
+   "sym": 0.3609375,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 0,
+   "sym": 0.4046875,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 1,
+   "sym": 0.353125,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 2,
+   "sym": 0.4203125,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 3,
+   "sym": 0.478125,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 1,
+   "task": 0,
+   "sym": 0.2171875,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 0,
+   "sym": 0.2109375,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 1,
+   "sym": 0.20625,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 0,
+   "sym": 0.19375,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 1,
+   "sym": 0.1890625,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 2,
+   "sym": 0.2359375,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 0,
+   "sym": 0.1640625,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 1,
+   "sym": 0.1421875,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 2,
+   "sym": 0.1734375,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 3,
+   "sym": 0.184375,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 0,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 1,
+   "task": 0,
+   "sym": 0.4375,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 0,
+   "sym": 0.3859375,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 1,
+   "sym": 0.3796875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 0,
+   "sym": 0.4203125,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 1,
+   "sym": 0.41875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 2,
+   "sym": 0.35,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 0,
+   "sym": 0.3640625,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 1,
+   "sym": 0.3796875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 2,
+   "sym": 0.3921875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 3,
+   "sym": 0.4328125,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 0,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 1,
+   "task": 0,
+   "sym": 0.1671875,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 0,
+   "sym": 0.159375,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 1,
+   "sym": 0.165625,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 0,
+   "sym": 0.153125,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 1,
+   "sym": 0.165625,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 2,
+   "sym": 0.1765625,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 0,
+   "sym": 0.14375,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 1,
+   "sym": 0.178125,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 2,
+   "sym": 0.171875,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 3,
+   "sym": 0.1296875,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 1,
+   "task": 0,
+   "sym": 0.3453125,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 0,
+   "sym": 0.3640625,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 1,
+   "sym": 0.3640625,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 0,
+   "sym": 0.3515625,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 1,
+   "sym": 0.38125,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 2,
+   "sym": 0.39375,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 0,
+   "sym": 0.359375,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 1,
+   "sym": 0.3671875,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 2,
+   "sym": 0.359375,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 3,
+   "sym": 0.3703125,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 1,
+   "task": 0,
+   "sym": 0.2359375,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 0,
+   "sym": 0.2265625,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 1,
+   "sym": 0.2125,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 0,
+   "sym": 0.1921875,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 1,
+   "sym": 0.1828125,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 2,
+   "sym": 0.1625,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 0,
+   "sym": 0.2,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 1,
+   "sym": 0.1953125,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 2,
+   "sym": 0.2015625,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 3,
+   "sym": 0.1875,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 1,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 1,
+   "task": 0,
+   "sym": 0.4125,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 0,
+   "sym": 0.3640625,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 1,
+   "sym": 0.396875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 0,
+   "sym": 0.375,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 1,
+   "sym": 0.390625,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 2,
+   "sym": 0.396875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 0,
+   "sym": 0.3546875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 1,
+   "sym": 0.3671875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 2,
+   "sym": 0.3640625,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 3,
+   "sym": 0.3671875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 1,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 1,
+   "task": 0,
+   "sym": 0.15625,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 0,
+   "sym": 0.209375,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 1,
+   "sym": 0.153125,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 0,
+   "sym": 0.14375,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 1,
+   "sym": 0.1640625,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 2,
+   "sym": 0.2125,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 0,
+   "sym": 0.2140625,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 1,
+   "sym": 0.134375,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 2,
+   "sym": 0.25,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 3,
+   "sym": 0.1640625,
+   "exact": 0.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 1,
+   "task": 0,
+   "sym": 0.3859375,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 0,
+   "sym": 0.428125,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 1,
+   "sym": 0.3984375,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 0,
+   "sym": 0.346875,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 1,
+   "sym": 0.3546875,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 2,
+   "sym": 0.3609375,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 0,
+   "sym": 0.3640625,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 1,
+   "sym": 0.390625,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 2,
+   "sym": 0.396875,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 3,
+   "sym": 0.3859375,
+   "exact": 0.25,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "LSTM + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 1,
+   "task": 0,
+   "sym": 0.1875,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 0,
+   "sym": 0.1703125,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 1,
+   "sym": 0.209375,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 0,
+   "sym": 0.2015625,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 1,
+   "sym": 0.18125,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 2,
+   "sym": 0.2234375,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 0,
+   "sym": 0.140625,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 1,
+   "sym": 0.1828125,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 2,
+   "sym": 0.1703125,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 3,
+   "sym": 0.15,
+   "exact": 0.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + EWC"
+  },
+  {
+   "seed": 2,
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 1,
+   "task": 0,
+   "sym": 0.4265625,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 0,
+   "sym": 0.3875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 1,
+   "sym": 0.371875,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 0,
+   "sym": 0.3625,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 1,
+   "sym": 0.3734375,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 2,
+   "sym": 0.425,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 0,
+   "sym": 0.3953125,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 1,
+   "sym": 0.3453125,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 2,
+   "sym": 0.4015625,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 3,
+   "sym": 0.3984375,
+   "exact": 0.25,
+   "method": "Transformer + small replay"
+  },
+  {
+   "seed": 2,
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0,
+   "method": "Transformer + small replay"
+  }
+ ],
+ "time": [
+  {
+   "method": "LSTM + EWC",
+   "s": 19.9006187915802
+  },
+  {
+   "method": "LSTM + small replay",
+   "s": 21.194138526916504
+  },
+  {
+   "method": "Transformer + EWC",
+   "s": 33.41949272155762
+  },
+  {
+   "method": "Transformer + small replay",
+   "s": 39.22557592391968
+  },
+  {
+   "method": "LSTM + EWC",
+   "s": 20.54618740081787
+  },
+  {
+   "method": "LSTM + small replay",
+   "s": 23.105492115020752
+  },
+  {
+   "method": "Transformer + EWC",
+   "s": 35.98986029624939
+  },
+  {
+   "method": "Transformer + small replay",
+   "s": 41.97877049446106
+  },
+  {
+   "method": "LSTM + EWC",
+   "s": 22.44275212287903
+  },
+  {
+   "method": "LSTM + small replay",
+   "s": 22.29223871231079
+  },
+  {
+   "method": "Transformer + EWC",
+   "s": 34.85386681556702
+  },
+  {
+   "method": "Transformer + small replay",
+   "s": 36.955952167510986
+  }
+ ],
+ "dev": [
+  {
+   "method": "LSTM",
+   "lam": 9.999999999999999e-06,
+   "all": 0.315625,
+   "last": 1.0
+  },
+  {
+   "method": "LSTM",
+   "lam": 0.0001,
+   "all": 0.3209375,
+   "last": 1.0
+  },
+  {
+   "method": "LSTM",
+   "lam": 0.001,
+   "all": 0.30625,
+   "last": 1.0
+  },
+  {
+   "method": "LSTM",
+   "lam": 0.01,
+   "all": 0.3040625,
+   "last": 1.0
+  },
+  {
+   "method": "LSTM",
+   "lam": 0.1,
+   "all": 0.3315625,
+   "last": 1.0
+  },
+  {
+   "method": "LSTM",
+   "lam": 1.0,
+   "all": 0.3128125,
+   "last": 0.884375
+  },
+  {
+   "method": "LSTM",
+   "lam": 10.0,
+   "all": 0.19437500000000002,
+   "last": 0.1609375
+  },
+  {
+   "method": "LSTM",
+   "lam": 100.0,
+   "all": 0.19124999999999998,
+   "last": 0.146875
+  },
+  {
+   "method": "LSTM",
+   "lam": 1000.0,
+   "all": 0.20875000000000005,
+   "last": 0.1453125
+  },
+  {
+   "method": "LSTM",
+   "lam": 10000.0,
+   "all": 0.2665625,
+   "last": 0.128125
+  },
+  {
+   "method": "LSTM",
+   "lam": 100000.0,
+   "all": 0.29406249999999995,
+   "last": 0.134375
+  },
+  {
+   "method": "LSTM",
+   "lam": 1000000.0,
+   "all": 0.301875,
+   "last": 0.134375
+  },
+  {
+   "method": "Transformer",
+   "lam": 9.999999999999999e-06,
+   "all": 0.31875,
+   "last": 1.0
+  },
+  {
+   "method": "Transformer",
+   "lam": 0.0001,
+   "all": 0.31906249999999997,
+   "last": 1.0
+  },
+  {
+   "method": "Transformer",
+   "lam": 0.001,
+   "all": 0.32875,
+   "last": 1.0
+  },
+  {
+   "method": "Transformer",
+   "lam": 0.01,
+   "all": 0.3103125,
+   "last": 1.0
+  },
+  {
+   "method": "Transformer",
+   "lam": 0.1,
+   "all": 0.3578125,
+   "last": 1.0
+  },
+  {
+   "method": "Transformer",
+   "lam": 1.0,
+   "all": 0.3496875,
+   "last": 0.996875
+  },
+  {
+   "method": "Transformer",
+   "lam": 10.0,
+   "all": 0.209375,
+   "last": 0.1515625
+  },
+  {
+   "method": "Transformer",
+   "lam": 100.0,
+   "all": 0.2621875,
+   "last": 0.128125
+  },
+  {
+   "method": "Transformer",
+   "lam": 1000.0,
+   "all": 0.2925,
+   "last": 0.11875
+  },
+  {
+   "method": "Transformer",
+   "lam": 10000.0,
+   "all": 0.35250000000000004,
+   "last": 0.128125
+  },
+  {
+   "method": "Transformer",
+   "lam": 100000.0,
+   "all": 0.295625,
+   "last": 0.096875
+  },
+  {
+   "method": "Transformer",
+   "lam": 1000000.0,
+   "all": 0.2678125,
+   "last": 0.1578125
+  }
+ ],
+ "best": {
+  "LSTM": 0.1,
+  "Transformer": 0.1
+ }
+}

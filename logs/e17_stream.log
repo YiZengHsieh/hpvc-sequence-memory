@@ -1,0 +1,19 @@
+{'symbols': 9984, 's': np.float64(4.4259500000976004e-05), 'hit': np.float64(1.0)}
+{'symbols': 99968, 's': np.float64(0.00036836649999827387), 'hit': np.float64(1.0)}
+{'symbols': 1000000, 's': np.float64(0.003799763499998221), 'hit': np.float64(1.0)}
+{'symbols': 10000000, 's': np.float64(0.04149469500001146), 'hit': np.float64(1.0)}
+{'symbols': 30000000, 's': np.float64(0.12415972900001293), 'hit': np.float64(1.0)}
+{'n': 1000, 'seed': 0, 'ctx': 3, 'acc': np.float64(0.274)}
+{'n': 1000, 'seed': 1, 'ctx': 4, 'acc': np.float64(0.268)}
+{'n': 1000, 'seed': 2, 'ctx': 5, 'acc': np.float64(0.284)}
+{'n': 10000, 'seed': 0, 'ctx': 3, 'acc': np.float64(0.352)}
+{'n': 10000, 'seed': 1, 'ctx': 3, 'acc': np.float64(0.33666666666666667)}
+{'n': 10000, 'seed': 2, 'ctx': 4, 'acc': np.float64(0.35933333333333334)}
+{'n': 100000, 'seed': 0, 'ctx': 4, 'acc': np.float64(0.43)}
+{'n': 100000, 'seed': 1, 'ctx': 4, 'acc': np.float64(0.41133333333333333)}
+{'n': 100000, 'seed': 2, 'ctx': 4, 'acc': np.float64(0.44333333333333336)}
+{'n': 1000000, 'seed': 0, 'ctx': 5, 'acc': np.float64(0.5273333333333333)}
+{'n': 1000000, 'seed': 1, 'ctx': 5, 'acc': np.float64(0.5226666666666666)}
+{'n': 1000000, 'seed': 2, 'ctx': 4, 'acc': np.float64(0.5233333333333333)}
+saved e17
+slope 1.022956211610086

@@ -1,0 +1,37 @@
+{'method': 'LSTM', 'lam': np.float64(9.999999999999999e-06), 'all': np.float64(0.315625), 'last': np.float64(1.0)}
+{'method': 'LSTM', 'lam': np.float64(0.0001), 'all': np.float64(0.3209375), 'last': np.float64(1.0)}
+{'method': 'LSTM', 'lam': np.float64(0.001), 'all': np.float64(0.30625), 'last': np.float64(1.0)}
+{'method': 'LSTM', 'lam': np.float64(0.01), 'all': np.float64(0.3040625), 'last': np.float64(1.0)}
+{'method': 'LSTM', 'lam': np.float64(0.1), 'all': np.float64(0.3315625), 'last': np.float64(1.0)}
+{'method': 'LSTM', 'lam': np.float64(1.0), 'all': np.float64(0.3128125), 'last': np.float64(0.884375)}
+{'method': 'LSTM', 'lam': np.float64(10.0), 'all': np.float64(0.19437500000000002), 'last': np.float64(0.1609375)}
+{'method': 'LSTM', 'lam': np.float64(100.0), 'all': np.float64(0.19124999999999998), 'last': np.float64(0.146875)}
+{'method': 'LSTM', 'lam': np.float64(1000.0), 'all': np.float64(0.20875000000000005), 'last': np.float64(0.1453125)}
+{'method': 'LSTM', 'lam': np.float64(10000.0), 'all': np.float64(0.2665625), 'last': np.float64(0.128125)}
+{'method': 'LSTM', 'lam': np.float64(100000.0), 'all': np.float64(0.29406249999999995), 'last': np.float64(0.134375)}
+{'method': 'LSTM', 'lam': np.float64(1000000.0), 'all': np.float64(0.301875), 'last': np.float64(0.134375)}
+{'method': 'Transformer', 'lam': np.float64(9.999999999999999e-06), 'all': np.float64(0.31875), 'last': np.float64(1.0)}
+{'method': 'Transformer', 'lam': np.float64(0.0001), 'all': np.float64(0.31906249999999997), 'last': np.float64(1.0)}
+{'method': 'Transformer', 'lam': np.float64(0.001), 'all': np.float64(0.32875), 'last': np.float64(1.0)}
+{'method': 'Transformer', 'lam': np.float64(0.01), 'all': np.float64(0.3103125), 'last': np.float64(1.0)}
+{'method': 'Transformer', 'lam': np.float64(0.1), 'all': np.float64(0.3578125), 'last': np.float64(1.0)}
+{'method': 'Transformer', 'lam': np.float64(1.0), 'all': np.float64(0.3496875), 'last': np.float64(0.996875)}
+{'method': 'Transformer', 'lam': np.float64(10.0), 'all': np.float64(0.209375), 'last': np.float64(0.1515625)}
+{'method': 'Transformer', 'lam': np.float64(100.0), 'all': np.float64(0.2621875), 'last': np.float64(0.128125)}
+{'method': 'Transformer', 'lam': np.float64(1000.0), 'all': np.float64(0.2925), 'last': np.float64(0.11875)}
+{'method': 'Transformer', 'lam': np.float64(10000.0), 'all': np.float64(0.35250000000000004), 'last': np.float64(0.128125)}
+{'method': 'Transformer', 'lam': np.float64(100000.0), 'all': np.float64(0.295625), 'last': np.float64(0.096875)}
+{'method': 'Transformer', 'lam': np.float64(1000000.0), 'all': np.float64(0.2678125), 'last': np.float64(0.1578125)}
+0 LSTM + EWC [np.float64(0.21), np.float64(0.17), np.float64(0.18), np.float64(0.15), np.float64(1.0)] 20
+0 LSTM + small replay [np.float64(0.4), np.float64(0.35), np.float64(0.42), np.float64(0.48), np.float64(1.0)] 21
+0 Transformer + EWC [np.float64(0.16), np.float64(0.14), np.float64(0.17), np.float64(0.18), np.float64(1.0)] 33
+0 Transformer + small replay [np.float64(0.36), np.float64(0.38), np.float64(0.39), np.float64(0.43), np.float64(1.0)] 39
+1 LSTM + EWC [np.float64(0.14), np.float64(0.18), np.float64(0.17), np.float64(0.13), np.float64(1.0)] 21
+1 LSTM + small replay [np.float64(0.36), np.float64(0.37), np.float64(0.36), np.float64(0.37), np.float64(1.0)] 23
+1 Transformer + EWC [np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.19), np.float64(1.0)] 36
+1 Transformer + small replay [np.float64(0.35), np.float64(0.37), np.float64(0.36), np.float64(0.37), np.float64(1.0)] 42
+2 LSTM + EWC [np.float64(0.21), np.float64(0.13), np.float64(0.25), np.float64(0.16), np.float64(1.0)] 22
+2 LSTM + small replay [np.float64(0.36), np.float64(0.39), np.float64(0.4), np.float64(0.39), np.float64(1.0)] 22
+2 Transformer + EWC [np.float64(0.14), np.float64(0.18), np.float64(0.17), np.float64(0.15), np.float64(1.0)] 35
+2 Transformer + small replay [np.float64(0.4), np.float64(0.35), np.float64(0.4), np.float64(0.4), np.float64(1.0)] 37
+saved e11_cl

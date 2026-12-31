@@ -1,0 +1,4 @@
+saved e15
+{'M': 22, 'n': 372, 'Lmin': 24, 'Lmed': 45.0, 'Lmax': 103, 'total': 17669, 'hpvc4': np.float64(1.0), 'need_bits': np.float64(78793.6972697024), 'digits_fixed': np.float64(3581.531694077382)}
+{4: np.float64(0.0), 11: np.float64(0.0), 21: np.float64(0.0), 31: np.float64(0.153), 40: np.float64(0.403), 53: np.float64(0.712), 60: np.float64(0.839), 80: np.float64(0.933), 100: np.float64(0.997), 160: np.float64(1.0)}
+float vs integer, max difference for b<=52: 0.0

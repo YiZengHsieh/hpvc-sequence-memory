@@ -1,0 +1,24 @@
+{'seed': 0, 'n': 10, 'method': 'HTM', 'acc': np.float64(0.388813467282107)}
+saved e12_htm
+{'seed': 0, 'n': 30, 'method': 'HTM', 'acc': np.float64(0.40238935650285096)}
+saved e12_htm
+{'seed': 0, 'n': 100, 'method': 'HTM', 'acc': np.float64(0.42682595710019006)}
+saved e12_htm
+{'seed': 0, 'n': 222, 'method': 'HTM', 'acc': np.float64(0.4189519413521586)}
+saved e12_htm
+{'seed': 1, 'n': 10, 'method': 'HTM', 'acc': np.float64(0.40483301656258486)}
+saved e12_htm
+{'seed': 1, 'n': 30, 'method': 'HTM', 'acc': np.float64(0.42275319033396686)}
+saved e12_htm
+{'seed': 1, 'n': 100, 'method': 'HTM', 'acc': np.float64(0.41134944338854196)}
+saved e12_htm
+{'seed': 1, 'n': 222, 'method': 'HTM', 'acc': np.float64(0.42981265272875374)}
+saved e12_htm
+{'seed': 2, 'n': 10, 'method': 'HTM', 'acc': np.float64(0.3920716806950855)}
+saved e12_htm
+{'seed': 2, 'n': 30, 'method': 'HTM', 'acc': np.float64(0.3926147162639153)}
+saved e12_htm
+{'seed': 2, 'n': 100, 'method': 'HTM', 'acc': np.float64(0.390985609557426)}
+saved e12_htm
+{'seed': 2, 'n': 222, 'method': 'HTM', 'acc': np.float64(0.41623676350800975)}
+saved e12_htm

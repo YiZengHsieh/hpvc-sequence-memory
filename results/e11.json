@@ -1,0 +1,2553 @@
+{
+ "rows": [
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 0,
+   "task": 0,
+   "sym": 0.88125,
+   "exact": 0.8125
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 0,
+   "task": 0,
+   "sym": 0.6453125,
+   "exact": 0.1875
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 1,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 1,
+   "task": 0,
+   "sym": 0.8734375,
+   "exact": 0.8125
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 1,
+   "task": 1,
+   "sym": 0.7625,
+   "exact": 0.625
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 1,
+   "task": 0,
+   "sym": 0.6109375,
+   "exact": 0.125
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 1,
+   "task": 1,
+   "sym": 0.56875,
+   "exact": 0.125
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 2,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 2,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 2,
+   "task": 0,
+   "sym": 0.878125,
+   "exact": 0.8125
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 2,
+   "task": 1,
+   "sym": 0.775,
+   "exact": 0.625
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 2,
+   "task": 2,
+   "sym": 0.75625,
+   "exact": 0.6875
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 2,
+   "task": 0,
+   "sym": 0.596875,
+   "exact": 0.0625
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 2,
+   "task": 1,
+   "sym": 0.5625,
+   "exact": 0.125
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 2,
+   "task": 2,
+   "sym": 0.446875,
+   "exact": 0.125
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 3,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 3,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 3,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 0,
+   "sym": 0.8734375,
+   "exact": 0.8125
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 1,
+   "sym": 0.775,
+   "exact": 0.625
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 2,
+   "sym": 0.7609375,
+   "exact": 0.6875
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 3,
+   "sym": 0.8234375,
+   "exact": 0.75
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 3,
+   "task": 0,
+   "sym": 0.590625,
+   "exact": 0.0625
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 3,
+   "task": 1,
+   "sym": 0.5515625,
+   "exact": 0.125
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 3,
+   "task": 2,
+   "sym": 0.4484375,
+   "exact": 0.125
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 3,
+   "task": 3,
+   "sym": 0.3546875,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 4,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 4,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 4,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 4,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 0,
+   "sym": 0.8734375,
+   "exact": 0.8125
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 1,
+   "sym": 0.775,
+   "exact": 0.625
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 2,
+   "sym": 0.7625,
+   "exact": 0.6875
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 3,
+   "sym": 0.8265625,
+   "exact": 0.75
+  },
+  {
+   "seed": 0,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 4,
+   "sym": 0.7734375,
+   "exact": 0.6875
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 4,
+   "task": 0,
+   "sym": 0.5171875,
+   "exact": 0.0625
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 4,
+   "task": 1,
+   "sym": 0.54375,
+   "exact": 0.125
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 4,
+   "task": 2,
+   "sym": 0.4234375,
+   "exact": 0.125
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 4,
+   "task": 3,
+   "sym": 0.3453125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "8-gram",
+   "after": 4,
+   "task": 4,
+   "sym": 0.43125,
+   "exact": 0.0625
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 1,
+   "task": 0,
+   "sym": 0.178125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 2,
+   "task": 0,
+   "sym": 0.14375,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 2,
+   "task": 1,
+   "sym": 0.2140625,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 3,
+   "task": 0,
+   "sym": 0.2140625,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 3,
+   "task": 1,
+   "sym": 0.1421875,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 3,
+   "task": 2,
+   "sym": 0.19375,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 4,
+   "task": 0,
+   "sym": 0.1625,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 4,
+   "task": 1,
+   "sym": 0.1328125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 4,
+   "task": 2,
+   "sym": 0.1171875,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 4,
+   "task": 3,
+   "sym": 0.2078125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 1,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 2,
+   "task": 0,
+   "sym": 0.990625,
+   "exact": 0.9375
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 2,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 2,
+   "task": 2,
+   "sym": 0.8921875,
+   "exact": 0.8125
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 1,
+   "task": 0,
+   "sym": 0.2125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 2,
+   "task": 0,
+   "sym": 0.1859375,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 2,
+   "task": 1,
+   "sym": 0.15,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 3,
+   "task": 0,
+   "sym": 0.1453125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 3,
+   "task": 1,
+   "sym": 0.178125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 3,
+   "task": 2,
+   "sym": 0.159375,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 4,
+   "task": 0,
+   "sym": 0.1609375,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 4,
+   "task": 1,
+   "sym": 0.1515625,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 4,
+   "task": 2,
+   "sym": 0.1234375,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 4,
+   "task": 3,
+   "sym": 0.228125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Transformer",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 1,
+   "task": 0,
+   "sym": 0.1328125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 2,
+   "task": 0,
+   "sym": 0.15,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 2,
+   "task": 1,
+   "sym": 0.159375,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 3,
+   "task": 0,
+   "sym": 0.18125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 3,
+   "task": 1,
+   "sym": 0.1421875,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 3,
+   "task": 2,
+   "sym": 0.165625,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 4,
+   "task": 0,
+   "sym": 0.1859375,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 4,
+   "task": 1,
+   "sym": 0.1171875,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 4,
+   "task": 2,
+   "sym": 0.1453125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 4,
+   "task": 3,
+   "sym": 0.078125,
+   "exact": 0.0
+  },
+  {
+   "seed": 0,
+   "method": "Mamba",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 0,
+   "task": 0,
+   "sym": 0.753125,
+   "exact": 0.625
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 0,
+   "task": 0,
+   "sym": 0.5265625,
+   "exact": 0.125
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 1,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 1,
+   "task": 0,
+   "sym": 0.7546875,
+   "exact": 0.625
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 1,
+   "task": 1,
+   "sym": 0.846875,
+   "exact": 0.75
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 1,
+   "task": 0,
+   "sym": 0.5140625,
+   "exact": 0.125
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 1,
+   "task": 1,
+   "sym": 0.56875,
+   "exact": 0.0625
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 2,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 2,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 2,
+   "task": 0,
+   "sym": 0.753125,
+   "exact": 0.625
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 2,
+   "task": 1,
+   "sym": 0.8484375,
+   "exact": 0.75
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 2,
+   "task": 2,
+   "sym": 0.828125,
+   "exact": 0.75
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 2,
+   "task": 0,
+   "sym": 0.5,
+   "exact": 0.125
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 2,
+   "task": 1,
+   "sym": 0.5609375,
+   "exact": 0.0625
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 2,
+   "task": 2,
+   "sym": 0.446875,
+   "exact": 0.125
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 3,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 3,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 3,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 0,
+   "sym": 0.7578125,
+   "exact": 0.625
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 1,
+   "sym": 0.840625,
+   "exact": 0.75
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 2,
+   "sym": 0.8140625,
+   "exact": 0.75
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 3,
+   "sym": 0.88125,
+   "exact": 0.8125
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 3,
+   "task": 0,
+   "sym": 0.4578125,
+   "exact": 0.125
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 3,
+   "task": 1,
+   "sym": 0.521875,
+   "exact": 0.0625
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 3,
+   "task": 2,
+   "sym": 0.425,
+   "exact": 0.0625
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 3,
+   "task": 3,
+   "sym": 0.5640625,
+   "exact": 0.1875
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 4,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 4,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 4,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 4,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 0,
+   "sym": 0.7578125,
+   "exact": 0.625
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 1,
+   "sym": 0.7984375,
+   "exact": 0.6875
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 2,
+   "sym": 0.7609375,
+   "exact": 0.6875
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 3,
+   "sym": 0.8265625,
+   "exact": 0.75
+  },
+  {
+   "seed": 1,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 4,
+   "sym": 0.846875,
+   "exact": 0.75
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 4,
+   "task": 0,
+   "sym": 0.4453125,
+   "exact": 0.125
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 4,
+   "task": 1,
+   "sym": 0.440625,
+   "exact": 0.0625
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 4,
+   "task": 2,
+   "sym": 0.4109375,
+   "exact": 0.0625
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 4,
+   "task": 3,
+   "sym": 0.5375,
+   "exact": 0.1875
+  },
+  {
+   "seed": 1,
+   "method": "8-gram",
+   "after": 4,
+   "task": 4,
+   "sym": 0.3890625,
+   "exact": 0.0625
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 1,
+   "task": 0,
+   "sym": 0.1578125,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 2,
+   "task": 0,
+   "sym": 0.1296875,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 2,
+   "task": 1,
+   "sym": 0.1578125,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 3,
+   "task": 0,
+   "sym": 0.1640625,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 3,
+   "task": 1,
+   "sym": 0.121875,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 3,
+   "task": 2,
+   "sym": 0.165625,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 4,
+   "task": 0,
+   "sym": 0.134375,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 4,
+   "task": 1,
+   "sym": 0.128125,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 4,
+   "task": 2,
+   "sym": 0.196875,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 4,
+   "task": 3,
+   "sym": 0.16875,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 1,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 2,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 2,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 2,
+   "task": 2,
+   "sym": 0.953125,
+   "exact": 0.9375
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 1,
+   "sym": 0.95625,
+   "exact": 0.9375
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 1,
+   "task": 0,
+   "sym": 0.2015625,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 2,
+   "task": 0,
+   "sym": 0.1546875,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 2,
+   "task": 1,
+   "sym": 0.178125,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 3,
+   "task": 0,
+   "sym": 0.1,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 3,
+   "task": 1,
+   "sym": 0.13125,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 3,
+   "task": 2,
+   "sym": 0.1671875,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 4,
+   "task": 0,
+   "sym": 0.134375,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 4,
+   "task": 1,
+   "sym": 0.1484375,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 4,
+   "task": 2,
+   "sym": 0.14375,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 4,
+   "task": 3,
+   "sym": 0.203125,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Transformer",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 1,
+   "task": 0,
+   "sym": 0.1203125,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 2,
+   "task": 0,
+   "sym": 0.115625,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 2,
+   "task": 1,
+   "sym": 0.146875,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 3,
+   "task": 0,
+   "sym": 0.128125,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 3,
+   "task": 1,
+   "sym": 0.15625,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 3,
+   "task": 2,
+   "sym": 0.140625,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 4,
+   "task": 0,
+   "sym": 0.1890625,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 4,
+   "task": 1,
+   "sym": 0.1546875,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 4,
+   "task": 2,
+   "sym": 0.146875,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 4,
+   "task": 3,
+   "sym": 0.15,
+   "exact": 0.0
+  },
+  {
+   "seed": 1,
+   "method": "Mamba",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 0,
+   "task": 0,
+   "sym": 0.76875,
+   "exact": 0.6875
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 0,
+   "task": 0,
+   "sym": 0.525,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 1,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 1,
+   "task": 0,
+   "sym": 0.7265625,
+   "exact": 0.625
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 1,
+   "task": 1,
+   "sym": 0.721875,
+   "exact": 0.625
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 1,
+   "task": 0,
+   "sym": 0.4453125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 1,
+   "task": 1,
+   "sym": 0.578125,
+   "exact": 0.25
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 2,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 2,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 2,
+   "task": 0,
+   "sym": 0.7328125,
+   "exact": 0.625
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 2,
+   "task": 1,
+   "sym": 0.7234375,
+   "exact": 0.625
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 2,
+   "task": 2,
+   "sym": 0.8109375,
+   "exact": 0.6875
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 2,
+   "task": 0,
+   "sym": 0.3921875,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 2,
+   "task": 1,
+   "sym": 0.5421875,
+   "exact": 0.1875
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 2,
+   "task": 2,
+   "sym": 0.55,
+   "exact": 0.1875
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 3,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 3,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 3,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 0,
+   "sym": 0.7296875,
+   "exact": 0.625
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 1,
+   "sym": 0.725,
+   "exact": 0.625
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 2,
+   "sym": 0.8109375,
+   "exact": 0.6875
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 3,
+   "task": 3,
+   "sym": 0.7328125,
+   "exact": 0.625
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 3,
+   "task": 0,
+   "sym": 0.36875,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 3,
+   "task": 1,
+   "sym": 0.5,
+   "exact": 0.1875
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 3,
+   "task": 2,
+   "sym": 0.5453125,
+   "exact": 0.1875
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 3,
+   "task": 3,
+   "sym": 0.509375,
+   "exact": 0.125
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 4,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 4,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 4,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 4,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 0,
+   "sym": 0.7296875,
+   "exact": 0.625
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 1,
+   "sym": 0.725,
+   "exact": 0.625
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 2,
+   "sym": 0.8109375,
+   "exact": 0.6875
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 3,
+   "sym": 0.73125,
+   "exact": 0.625
+  },
+  {
+   "seed": 2,
+   "method": "HPVC, no start symbol",
+   "after": 4,
+   "task": 4,
+   "sym": 0.925,
+   "exact": 0.875
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 4,
+   "task": 0,
+   "sym": 0.34375,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 4,
+   "task": 1,
+   "sym": 0.4875,
+   "exact": 0.1875
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 4,
+   "task": 2,
+   "sym": 0.51875,
+   "exact": 0.125
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 4,
+   "task": 3,
+   "sym": 0.4921875,
+   "exact": 0.125
+  },
+  {
+   "seed": 2,
+   "method": "8-gram",
+   "after": 4,
+   "task": 4,
+   "sym": 0.4625,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 1,
+   "task": 0,
+   "sym": 0.1734375,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 2,
+   "task": 0,
+   "sym": 0.1890625,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 2,
+   "task": 1,
+   "sym": 0.134375,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 3,
+   "task": 0,
+   "sym": 0.15,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 3,
+   "task": 1,
+   "sym": 0.1859375,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 3,
+   "task": 2,
+   "sym": 0.18125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 4,
+   "task": 0,
+   "sym": 0.1484375,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 4,
+   "task": 1,
+   "sym": 0.1625,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 4,
+   "task": 2,
+   "sym": 0.1671875,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 4,
+   "task": 3,
+   "sym": 0.203125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 1,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 2,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 2,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 2,
+   "task": 2,
+   "sym": 0.990625,
+   "exact": 0.9375
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 0,
+   "sym": 0.9859375,
+   "exact": 0.9375
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 2,
+   "sym": 0.95625,
+   "exact": 0.9375
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "LSTM + full replay",
+   "after": 4,
+   "task": 4,
+   "sym": 0.915625,
+   "exact": 0.8125
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 1,
+   "task": 0,
+   "sym": 0.1828125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 2,
+   "task": 0,
+   "sym": 0.1734375,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 2,
+   "task": 1,
+   "sym": 0.1640625,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 3,
+   "task": 0,
+   "sym": 0.1,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 3,
+   "task": 1,
+   "sym": 0.128125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 3,
+   "task": 2,
+   "sym": 0.15625,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 4,
+   "task": 0,
+   "sym": 0.1421875,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 4,
+   "task": 1,
+   "sym": 0.15,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 4,
+   "task": 2,
+   "sym": 0.128125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 4,
+   "task": 3,
+   "sym": 0.15625,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Transformer",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 0,
+   "task": 0,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 1,
+   "task": 0,
+   "sym": 0.1734375,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 1,
+   "task": 1,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 2,
+   "task": 0,
+   "sym": 0.2,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 2,
+   "task": 1,
+   "sym": 0.1359375,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 2,
+   "task": 2,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 3,
+   "task": 0,
+   "sym": 0.1125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 3,
+   "task": 1,
+   "sym": 0.134375,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 3,
+   "task": 2,
+   "sym": 0.178125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 3,
+   "task": 3,
+   "sym": 1.0,
+   "exact": 1.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 4,
+   "task": 0,
+   "sym": 0.125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 4,
+   "task": 1,
+   "sym": 0.153125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 4,
+   "task": 2,
+   "sym": 0.1078125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 4,
+   "task": 3,
+   "sym": 0.125,
+   "exact": 0.0
+  },
+  {
+   "seed": 2,
+   "method": "Mamba",
+   "after": 4,
+   "task": 4,
+   "sym": 1.0,
+   "exact": 1.0
+  }
+ ],
+ "time": [
+  {
+   "HPVC": 0.0014243125915527344,
+   "HPVC, no start symbol": 0.000812530517578125,
+   "8-gram": 0.019214153289794922,
+   "LSTM": 21.327648878097534,
+   "LSTM + full replay": 20.60025644302368,
+   "Transformer": 32.231722831726074,
+   "Mamba": 93.16465544700623
+  },
+  {
+   "HPVC": 0.0017244815826416016,
+   "HPVC, no start symbol": 0.0012073516845703125,
+   "8-gram": 0.02590346336364746,
+   "LSTM": 21.04756808280945,
+   "LSTM + full replay": 22.47861123085022,
+   "Transformer": 39.36877727508545,
+   "Mamba": 96.8293023109436
+  },
+  {
+   "HPVC": 0.0011439323425292969,
+   "HPVC, no start symbol": 0.0007638931274414062,
+   "8-gram": 0.014566898345947266,
+   "LSTM": 20.030628442764282,
+   "LSTM + full replay": 23.26837420463562,
+   "Transformer": 35.40024399757385,
+   "Mamba": 105.73343777656555
+  }
+ ]
+}

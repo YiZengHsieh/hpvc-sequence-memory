@@ -1,0 +1,1318 @@
+{
+ "rows": [
+  {
+   "p": 0,
+   "method": "PV column (original)",
+   "k": 49,
+   "n": 1040,
+   "ci": [
+    0.035820626566535035,
+    0.06174347956739967
+   ]
+  },
+  {
+   "p": 0,
+   "method": "HPVC aligned",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0,
+   "method": "HPVC elastic",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0,
+   "method": "HPVC adaptive",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0,
+   "method": "Hopfield (Hebb)",
+   "k": 40,
+   "n": 1040,
+   "ci": [
+    0.028370908086553237,
+    0.05194920007541845
+   ]
+  },
+  {
+   "p": 0,
+   "method": "Hopfield (pseudo-inv.)",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0,
+   "method": "Modern Hopfield",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0,
+   "method": "Pixel nearest neighbour",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.1,
+   "method": "PV column (original)",
+   "k": 44,
+   "n": 1040,
+   "ci": [
+    0.0316653693155625,
+    0.05631873794505942
+   ]
+  },
+  {
+   "p": 0.1,
+   "method": "HPVC aligned",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.1,
+   "method": "HPVC elastic",
+   "k": 970,
+   "n": 1040,
+   "ci": [
+    0.9158171592632515,
+    0.9463827393349001
+   ]
+  },
+  {
+   "p": 0.1,
+   "method": "HPVC adaptive",
+   "k": 1038,
+   "n": 1040,
+   "ci": [
+    0.9930154188375501,
+    0.9994724644376555
+   ]
+  },
+  {
+   "p": 0.1,
+   "method": "Hopfield (Hebb)",
+   "k": 40,
+   "n": 1040,
+   "ci": [
+    0.028370908086553237,
+    0.05194920007541845
+   ]
+  },
+  {
+   "p": 0.1,
+   "method": "Hopfield (pseudo-inv.)",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.1,
+   "method": "Modern Hopfield",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.1,
+   "method": "Pixel nearest neighbour",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.2,
+   "method": "PV column (original)",
+   "k": 44,
+   "n": 1040,
+   "ci": [
+    0.0316653693155625,
+    0.05631873794505942
+   ]
+  },
+  {
+   "p": 0.2,
+   "method": "HPVC aligned",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.2,
+   "method": "HPVC elastic",
+   "k": 297,
+   "n": 1040,
+   "ci": [
+    0.2589534315461122,
+    0.3137786187041372
+   ]
+  },
+  {
+   "p": 0.2,
+   "method": "HPVC adaptive",
+   "k": 1022,
+   "n": 1040,
+   "ci": [
+    0.9728074661652195,
+    0.9890244207153851
+   ]
+  },
+  {
+   "p": 0.2,
+   "method": "Hopfield (Hebb)",
+   "k": 40,
+   "n": 1040,
+   "ci": [
+    0.028370908086553237,
+    0.05194920007541845
+   ]
+  },
+  {
+   "p": 0.2,
+   "method": "Hopfield (pseudo-inv.)",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.2,
+   "method": "Modern Hopfield",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.2,
+   "method": "Pixel nearest neighbour",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.3,
+   "method": "PV column (original)",
+   "k": 42,
+   "n": 1040,
+   "ci": [
+    0.030014581534595585,
+    0.054137526176701214
+   ]
+  },
+  {
+   "p": 0.3,
+   "method": "HPVC aligned",
+   "k": 1038,
+   "n": 1040,
+   "ci": [
+    0.9930154188375501,
+    0.9994724644376555
+   ]
+  },
+  {
+   "p": 0.3,
+   "method": "HPVC elastic",
+   "k": 48,
+   "n": 1040,
+   "ci": [
+    0.034986535873133724,
+    0.06066157048613844
+   ]
+  },
+  {
+   "p": 0.3,
+   "method": "HPVC adaptive",
+   "k": 1013,
+   "n": 1040,
+   "ci": [
+    0.9624906572999757,
+    0.9820972316086659
+   ]
+  },
+  {
+   "p": 0.3,
+   "method": "Hopfield (Hebb)",
+   "k": 40,
+   "n": 1040,
+   "ci": [
+    0.028370908086553237,
+    0.05194920007541845
+   ]
+  },
+  {
+   "p": 0.3,
+   "method": "Hopfield (pseudo-inv.)",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.3,
+   "method": "Modern Hopfield",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.3,
+   "method": "Pixel nearest neighbour",
+   "k": 1040,
+   "n": 1040,
+   "ci": [
+    0.9963198828245309,
+    1.0000000000000002
+   ]
+  },
+  {
+   "p": 0.4,
+   "method": "PV column (original)",
+   "k": 56,
+   "n": 1040,
+   "ci": [
+    0.04169726463439522,
+    0.06927883992217741
+   ]
+  },
+  {
+   "p": 0.4,
+   "method": "HPVC aligned",
+   "k": 898,
+   "n": 1040,
+   "ci": [
+    0.841251507852797,
+    0.8829964069696504
+   ]
+  },
+  {
+   "p": 0.4,
+   "method": "HPVC elastic",
+   "k": 38,
+   "n": 1040,
+   "ci": [
+    0.026734853970286243,
+    0.04975325464236033
+   ]
+  },
+  {
+   "p": 0.4,
+   "method": "HPVC adaptive",
+   "k": 722,
+   "n": 1040,
+   "ci": [
+    0.6655569782705086,
+    0.7214749762113282
+   ]
+  },
+  {
+   "p": 0.4,
+   "method": "Hopfield (Hebb)",
+   "k": 40,
+   "n": 1040,
+   "ci": [
+    0.028370908086553237,
+    0.05194920007541845
+   ]
+  },
+  {
+   "p": 0.4,
+   "method": "Hopfield (pseudo-inv.)",
+   "k": 1016,
+   "n": 1040,
+   "ci": [
+    0.9658918217353305,
+    0.9844440664972989
+   ]
+  },
+  {
+   "p": 0.4,
+   "method": "Modern Hopfield",
+   "k": 1028,
+   "n": 1040,
+   "ci": [
+    0.9799405296170661,
+    0.993387355911514
+   ]
+  },
+  {
+   "p": 0.4,
+   "method": "Pixel nearest neighbour",
+   "k": 1029,
+   "n": 1040,
+   "ci": [
+    0.9811600001074857,
+    0.9940838851957569
+   ]
+  },
+  {
+   "p": 0.45,
+   "method": "PV column (original)",
+   "k": 46,
+   "n": 1040,
+   "ci": [
+    0.033322821654629235,
+    0.0584932851553178
+   ]
+  },
+  {
+   "p": 0.45,
+   "method": "HPVC aligned",
+   "k": 427,
+   "n": 1040,
+   "ci": [
+    0.3810612524060102,
+    0.4407507685503719
+   ]
+  },
+  {
+   "p": 0.45,
+   "method": "HPVC elastic",
+   "k": 38,
+   "n": 1040,
+   "ci": [
+    0.026734853970286243,
+    0.04975325464236033
+   ]
+  },
+  {
+   "p": 0.45,
+   "method": "HPVC adaptive",
+   "k": 290,
+   "n": 1040,
+   "ci": [
+    0.25244420802105383,
+    0.30687584380655775
+   ]
+  },
+  {
+   "p": 0.45,
+   "method": "Hopfield (Hebb)",
+   "k": 40,
+   "n": 1040,
+   "ci": [
+    0.028370908086553237,
+    0.05194920007541845
+   ]
+  },
+  {
+   "p": 0.45,
+   "method": "Hopfield (pseudo-inv.)",
+   "k": 606,
+   "n": 1040,
+   "ci": [
+    0.5524721550996385,
+    0.6123038255213415
+   ]
+  },
+  {
+   "p": 0.45,
+   "method": "Modern Hopfield",
+   "k": 757,
+   "n": 1040,
+   "ci": [
+    0.7000345130453727,
+    0.7540574335496537
+   ]
+  },
+  {
+   "p": 0.45,
+   "method": "Pixel nearest neighbour",
+   "k": 770,
+   "n": 1040,
+   "ci": [
+    0.712888748859604,
+    0.7661111948060358
+   ]
+  },
+  {
+   "p": 0.48,
+   "method": "PV column (original)",
+   "k": 49,
+   "n": 1040,
+   "ci": [
+    0.035820626566535035,
+    0.06174347956739967
+   ]
+  },
+  {
+   "p": 0.48,
+   "method": "HPVC aligned",
+   "k": 116,
+   "n": 1040,
+   "ci": [
+    0.09381772927775812,
+    0.13211836175856806
+   ]
+  },
+  {
+   "p": 0.48,
+   "method": "HPVC elastic",
+   "k": 39,
+   "n": 1040,
+   "ci": [
+    0.02755189463336387,
+    0.05085221375394525
+   ]
+  },
+  {
+   "p": 0.48,
+   "method": "HPVC adaptive",
+   "k": 82,
+   "n": 1040,
+   "ci": [
+    0.06397389912979469,
+    0.09681819956800446
+   ]
+  },
+  {
+   "p": 0.48,
+   "method": "Hopfield (Hebb)",
+   "k": 42,
+   "n": 1040,
+   "ci": [
+    0.030014581534595585,
+    0.054137526176701214
+   ]
+  },
+  {
+   "p": 0.48,
+   "method": "Hopfield (pseudo-inv.)",
+   "k": 153,
+   "n": 1040,
+   "ci": [
+    0.1268863888746772,
+    0.16994169382416366
+   ]
+  },
+  {
+   "p": 0.48,
+   "method": "Modern Hopfield",
+   "k": 221,
+   "n": 1040,
+   "ci": [
+    0.18871927277144288,
+    0.23839679460445198
+   ]
+  },
+  {
+   "p": 0.48,
+   "method": "Pixel nearest neighbour",
+   "k": 217,
+   "n": 1040,
+   "ci": [
+    0.18505214033611447,
+    0.23439992794113015
+   ]
+  },
+  {
+   "p": 0.5,
+   "method": "PV column (original)",
+   "k": 40,
+   "n": 1040,
+   "ci": [
+    0.028370908086553237,
+    0.05194920007541845
+   ]
+  },
+  {
+   "p": 0.5,
+   "method": "HPVC aligned",
+   "k": 36,
+   "n": 1040,
+   "ci": [
+    0.025106989437718455,
+    0.04754911962560299
+   ]
+  },
+  {
+   "p": 0.5,
+   "method": "HPVC elastic",
+   "k": 39,
+   "n": 1040,
+   "ci": [
+    0.02755189463336387,
+    0.05085221375394525
+   ]
+  },
+  {
+   "p": 0.5,
+   "method": "HPVC adaptive",
+   "k": 37,
+   "n": 1040,
+   "ci": [
+    0.025919859494460122,
+    0.04865224934352388
+   ]
+  },
+  {
+   "p": 0.5,
+   "method": "Hopfield (Hebb)",
+   "k": 38,
+   "n": 1040,
+   "ci": [
+    0.026734853970286243,
+    0.04975325464236033
+   ]
+  },
+  {
+   "p": 0.5,
+   "method": "Hopfield (pseudo-inv.)",
+   "k": 30,
+   "n": 1040,
+   "ci": [
+    0.020279501219287427,
+    0.04088060919605867
+   ]
+  },
+  {
+   "p": 0.5,
+   "method": "Modern Hopfield",
+   "k": 30,
+   "n": 1040,
+   "ci": [
+    0.020279501219287427,
+    0.04088060919605867
+   ]
+  },
+  {
+   "p": 0.5,
+   "method": "Pixel nearest neighbour",
+   "k": 31,
+   "n": 1040,
+   "ci": [
+    0.02107764510629389,
+    0.04199846508371475
+   ]
+  }
+ ],
+ "geo": [
+  {
+   "scale": 1.0,
+   "shift": 0,
+   "method": "PV column (original)",
+   "k": 1,
+   "n": 26
+  },
+  {
+   "scale": 1.0,
+   "shift": 0,
+   "method": "HPVC aligned",
+   "k": 26,
+   "n": 26
+  },
+  {
+   "scale": 1.0,
+   "shift": 0,
+   "method": "HPVC elastic",
+   "k": 26,
+   "n": 26
+  },
+  {
+   "scale": 1.0,
+   "shift": 0,
+   "method": "HPVC adaptive",
+   "k": 26,
+   "n": 26
+  },
+  {
+   "scale": 1.0,
+   "shift": 0,
+   "method": "HPVC elastic, run cap",
+   "k": 26,
+   "n": 26
+  },
+  {
+   "scale": 1.0,
+   "shift": 0,
+   "method": "Pixel nearest neighbour",
+   "k": 26,
+   "n": 26
+  },
+  {
+   "scale": 1.0,
+   "shift": 1,
+   "method": "PV column (original)",
+   "k": 8,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 1,
+   "method": "HPVC aligned",
+   "k": 225,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 1,
+   "method": "HPVC elastic",
+   "k": 189,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 1,
+   "method": "HPVC adaptive",
+   "k": 217,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 1,
+   "method": "HPVC elastic, run cap",
+   "k": 86,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 1,
+   "method": "Pixel nearest neighbour",
+   "k": 234,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 2,
+   "method": "PV column (original)",
+   "k": 7,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 2,
+   "method": "HPVC aligned",
+   "k": 177,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 2,
+   "method": "HPVC elastic",
+   "k": 234,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 2,
+   "method": "HPVC adaptive",
+   "k": 233,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 2,
+   "method": "HPVC elastic, run cap",
+   "k": 234,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 2,
+   "method": "Pixel nearest neighbour",
+   "k": 192,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 3,
+   "method": "PV column (original)",
+   "k": 10,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 3,
+   "method": "HPVC aligned",
+   "k": 115,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 3,
+   "method": "HPVC elastic",
+   "k": 143,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 3,
+   "method": "HPVC adaptive",
+   "k": 139,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 3,
+   "method": "HPVC elastic, run cap",
+   "k": 86,
+   "n": 234
+  },
+  {
+   "scale": 1.0,
+   "shift": 3,
+   "method": "Pixel nearest neighbour",
+   "k": 125,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 0,
+   "method": "PV column (original)",
+   "k": 0,
+   "n": 26
+  },
+  {
+   "scale": 0.9,
+   "shift": 0,
+   "method": "HPVC aligned",
+   "k": 22,
+   "n": 26
+  },
+  {
+   "scale": 0.9,
+   "shift": 0,
+   "method": "HPVC elastic",
+   "k": 17,
+   "n": 26
+  },
+  {
+   "scale": 0.9,
+   "shift": 0,
+   "method": "HPVC adaptive",
+   "k": 22,
+   "n": 26
+  },
+  {
+   "scale": 0.9,
+   "shift": 0,
+   "method": "HPVC elastic, run cap",
+   "k": 7,
+   "n": 26
+  },
+  {
+   "scale": 0.9,
+   "shift": 0,
+   "method": "Pixel nearest neighbour",
+   "k": 24,
+   "n": 26
+  },
+  {
+   "scale": 0.9,
+   "shift": 1,
+   "method": "PV column (original)",
+   "k": 8,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 1,
+   "method": "HPVC aligned",
+   "k": 195,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 1,
+   "method": "HPVC elastic",
+   "k": 149,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 1,
+   "method": "HPVC adaptive",
+   "k": 192,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 1,
+   "method": "HPVC elastic, run cap",
+   "k": 99,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 1,
+   "method": "Pixel nearest neighbour",
+   "k": 212,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 2,
+   "method": "PV column (original)",
+   "k": 13,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 2,
+   "method": "HPVC aligned",
+   "k": 136,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 2,
+   "method": "HPVC elastic",
+   "k": 106,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 2,
+   "method": "HPVC adaptive",
+   "k": 133,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 2,
+   "method": "HPVC elastic, run cap",
+   "k": 63,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 2,
+   "method": "Pixel nearest neighbour",
+   "k": 162,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 3,
+   "method": "PV column (original)",
+   "k": 10,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 3,
+   "method": "HPVC aligned",
+   "k": 72,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 3,
+   "method": "HPVC elastic",
+   "k": 87,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 3,
+   "method": "HPVC adaptive",
+   "k": 96,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 3,
+   "method": "HPVC elastic, run cap",
+   "k": 99,
+   "n": 234
+  },
+  {
+   "scale": 0.9,
+   "shift": 3,
+   "method": "Pixel nearest neighbour",
+   "k": 87,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 0,
+   "method": "PV column (original)",
+   "k": 1,
+   "n": 26
+  },
+  {
+   "scale": 0.8,
+   "shift": 0,
+   "method": "HPVC aligned",
+   "k": 11,
+   "n": 26
+  },
+  {
+   "scale": 0.8,
+   "shift": 0,
+   "method": "HPVC elastic",
+   "k": 3,
+   "n": 26
+  },
+  {
+   "scale": 0.8,
+   "shift": 0,
+   "method": "HPVC adaptive",
+   "k": 9,
+   "n": 26
+  },
+  {
+   "scale": 0.8,
+   "shift": 0,
+   "method": "HPVC elastic, run cap",
+   "k": 5,
+   "n": 26
+  },
+  {
+   "scale": 0.8,
+   "shift": 0,
+   "method": "Pixel nearest neighbour",
+   "k": 10,
+   "n": 26
+  },
+  {
+   "scale": 0.8,
+   "shift": 1,
+   "method": "PV column (original)",
+   "k": 9,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 1,
+   "method": "HPVC aligned",
+   "k": 89,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 1,
+   "method": "HPVC elastic",
+   "k": 21,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 1,
+   "method": "HPVC adaptive",
+   "k": 67,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 1,
+   "method": "HPVC elastic, run cap",
+   "k": 47,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 1,
+   "method": "Pixel nearest neighbour",
+   "k": 92,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 2,
+   "method": "PV column (original)",
+   "k": 6,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 2,
+   "method": "HPVC aligned",
+   "k": 73,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 2,
+   "method": "HPVC elastic",
+   "k": 30,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 2,
+   "method": "HPVC adaptive",
+   "k": 48,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 2,
+   "method": "HPVC elastic, run cap",
+   "k": 45,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 2,
+   "method": "Pixel nearest neighbour",
+   "k": 79,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 3,
+   "method": "PV column (original)",
+   "k": 12,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 3,
+   "method": "HPVC aligned",
+   "k": 38,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 3,
+   "method": "HPVC elastic",
+   "k": 21,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 3,
+   "method": "HPVC adaptive",
+   "k": 34,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 3,
+   "method": "HPVC elastic, run cap",
+   "k": 47,
+   "n": 234
+  },
+  {
+   "scale": 0.8,
+   "shift": 3,
+   "method": "Pixel nearest neighbour",
+   "k": 41,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 0,
+   "method": "PV column (original)",
+   "k": 0,
+   "n": 26
+  },
+  {
+   "scale": 0.7,
+   "shift": 0,
+   "method": "HPVC aligned",
+   "k": 2,
+   "n": 26
+  },
+  {
+   "scale": 0.7,
+   "shift": 0,
+   "method": "HPVC elastic",
+   "k": 1,
+   "n": 26
+  },
+  {
+   "scale": 0.7,
+   "shift": 0,
+   "method": "HPVC adaptive",
+   "k": 1,
+   "n": 26
+  },
+  {
+   "scale": 0.7,
+   "shift": 0,
+   "method": "HPVC elastic, run cap",
+   "k": 3,
+   "n": 26
+  },
+  {
+   "scale": 0.7,
+   "shift": 0,
+   "method": "Pixel nearest neighbour",
+   "k": 4,
+   "n": 26
+  },
+  {
+   "scale": 0.7,
+   "shift": 1,
+   "method": "PV column (original)",
+   "k": 7,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 1,
+   "method": "HPVC aligned",
+   "k": 23,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 1,
+   "method": "HPVC elastic",
+   "k": 9,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 1,
+   "method": "HPVC adaptive",
+   "k": 13,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 1,
+   "method": "HPVC elastic, run cap",
+   "k": 39,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 1,
+   "method": "Pixel nearest neighbour",
+   "k": 25,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 2,
+   "method": "PV column (original)",
+   "k": 11,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 2,
+   "method": "HPVC aligned",
+   "k": 20,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 2,
+   "method": "HPVC elastic",
+   "k": 9,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 2,
+   "method": "HPVC adaptive",
+   "k": 16,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 2,
+   "method": "HPVC elastic, run cap",
+   "k": 27,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 2,
+   "method": "Pixel nearest neighbour",
+   "k": 27,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 3,
+   "method": "PV column (original)",
+   "k": 3,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 3,
+   "method": "HPVC aligned",
+   "k": 21,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 3,
+   "method": "HPVC elastic",
+   "k": 11,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 3,
+   "method": "HPVC adaptive",
+   "k": 17,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 3,
+   "method": "HPVC elastic, run cap",
+   "k": 39,
+   "n": 234
+  },
+  {
+   "scale": 0.7,
+   "shift": 3,
+   "method": "Pixel nearest neighbour",
+   "k": 22,
+   "n": 234
+  }
+ ]
+}
