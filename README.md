@@ -29,3 +29,6 @@ Mu-Chun Su, National Central University; Yi-Zeng Hsieh, National Taiwan Universi
 | Distance to a lifelong memory | `e15_devices.py`, `e16_joint.py`, `e17_stream.py` | Fig. 5 |
 
 The supplied `results/*.json` are the outputs used in the paper, and running a script overwrites its file. All seeds are fixed. Run times (E13, E17, learning times) depend on the machine.
+
+## License
+MIT, see [LICENSE](LICENSE). The public data sets fetched by `get_data.sh` keep their own licenses.
