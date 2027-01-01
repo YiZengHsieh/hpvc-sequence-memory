@@ -30,5 +30,22 @@ Mu-Chun Su, National Central University; Yi-Zeng Hsieh, National Taiwan Universi
 
 The supplied `results/*.json` are the outputs used in the paper, and running a script overwrites its file. All seeds are fixed. Run times (E13, E17, learning times) depend on the machine.
 
+## Citation
+Paper: [arXiv:2612.50076](https://arxiv.org/abs/2612.50076). If you use this code, please cite:
+
+```bibtex
+@misc{su2026hpvc,
+  author        = {Su, Mu-Chun and Hsieh, Yi-Zeng},
+  title         = {Hierarchical Place-Value Columns: {One}-Shot Sequence Memory with Provable Finite-Precision Recall},
+  year          = {2026},
+  month         = dec,
+  howpublished  = {arXiv:2612.50076},
+  eprint        = {2612.50076},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.50076}
+}
+```
+
 ## License
 MIT, see [LICENSE](LICENSE). The public data sets fetched by `get_data.sh` keep their own licenses.
