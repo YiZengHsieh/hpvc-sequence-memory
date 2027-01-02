@@ -3,6 +3,8 @@ Code and results for "Hierarchical Place-Value Columns: One-Shot Sequence Memory
 
 Mu-Chun Su, National Central University; Yi-Zeng Hsieh, National Taiwan University of Science and Technology
 
+Try it in your browser: [Hugging Face Space](https://huggingface.co/spaces/yzhsieh/neural-column-memory) or [GitHub Pages](https://yizenghsieh.github.io/neural-column-memory/en.html)
+
 - `pvc/core.py` flat columns, precision law, noise horizon, hierarchy
 - `pvc/similarity.py` aligned, elastic, adaptive, place-value and fragment read-outs; next-symbol prediction
 - `pvc/baselines.py`, `pvc/nets.py` compared methods (HTM, HDC, Hopfield, DTW, edit distance, LSTM, Transformer, Mamba)
